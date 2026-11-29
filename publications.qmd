@@ -1,7 +1,0 @@
----
-title: "Publications"
-description: "Publications — Romain Peter."
-toc: false
----
-
-{{< include _catalogue.qmd >}}
