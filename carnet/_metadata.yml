@@ -1,4 +1,1 @@
-format:
-  html:
-    include-after-body: ../assets/after-body-carnet.html
-
+toc: false

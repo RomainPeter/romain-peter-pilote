@@ -1,9 +1,7 @@
 ---
 title: "Publications"
-description: "Publications, travaux en cours et communications — Romain Peter."
+description: "Publications — Romain Peter."
 toc: false
 ---
-
-[Exporter les références · BibTeX ↓](assets/publications.bib){.text-link download="publications-romain-peter.bib"}
 
 {{< include _catalogue.qmd >}}

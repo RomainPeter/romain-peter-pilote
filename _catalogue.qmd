@@ -1,114 +1,20 @@
 ```{=html}
-<div class="catalogue-controls" data-filter-controls hidden>
-<div class="filter-field"><label for="publication-search">Chercher dans les références</label><input id="publication-search" type="search" placeholder="Auteur, titre, revue…" autocomplete="off"></div>
-<div class="filter-field"><label for="publication-theme">Domaine</label><select id="publication-theme"><option value="">Tous les domaines</option><option value="maths">Philosophie des mathématiques</option><option value="phenomenologie">Phénoménologie</option><option value="litterature">Littérature</option></select></div>
-<div class="filter-field"><label for="publication-status">Statut</label><select id="publication-status"><option value="">Tous les statuts</option><option value="paru">Parus</option><option value="a-paraitre">À paraître · acceptés</option><option value="preparation">En préparation</option></select></div>
+<div class="publication-list">
+<article class="publication" id="publication-01" aria-label="Article"><span class="year">2026</span><p>« <a href="https://doi.org/10.4000/16kmb">The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery</a> », European Journal of Pragmatism and American Philosophy, 18/1, 2026. DOI : 10.4000/16kmb.</p></article>
+<article class="publication" id="publication-02" aria-label="Compte rendu"><span class="year">2026</span><p>compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</p></article>
+<article class="publication" id="these-2026" aria-label="Thèse de doctorat"><span class="year">2026</span><p><a href="these.html">Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française</a>. Thèse de doctorat, Université de Strasbourg, sous la direction d’Édouard Mehl, 26 novembre 2026.</p></article>
+<article class="publication" id="publication-03" aria-label="Article"><span class="year">2025</span><p>« <a href="https://doi.org/10.3917/cite.102.0013">Jean Cavaillès : la nécessité de l’action</a> », Cités, no 102, 2025/2, p. 13-20. DOI : 10.3917/cite.102.0013.</p></article>
+<article class="publication" id="publication-04" aria-label="Article"><span class="year">2025</span><p>« <a href="https://doi.org/10.4000/13cnh">Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti</a> », Philosophia Scientiæ, 29/1, 2025, p. 77-94. DOI : 10.4000/13cnh.</p></article>
+<article class="publication" id="publication-05" aria-label="Article"><span class="year">2024</span><p>« Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024.</p></article>
+<article class="publication" id="publication-06" aria-label="Étude critique"><span class="year">2024</span><p>« Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024.</p></article>
+<article class="publication" id="publication-07" aria-label="Édition de texte"><span class="year">2024</span><p>« Theobald Süss, “La conscience transcendantale” », présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), Jean Héring. Phénoménologie et philosophie religieuse, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024.</p></article>
+<article class="publication" id="publication-12" aria-label="Billet de recherche"><span class="year">2022</span><p>« Découverte de deux lettres inédites de Husserl à la BNU », Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022.</p></article>
+<article class="publication" id="publication-13" aria-label="Article"><span class="year">2022</span><p>« Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse », Souffle de Perse, no 20, Fondation Saint-John Perse, juin 2022.</p></article>
+<article class="publication" id="publication-08" aria-label="Chapitre"><span class="year">2021</span><p>« Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature », dans Poetics and Hermeneutics of Pain and Pleasure, Newcastle upon Tyne, Cambridge Scholars Publishing, 2021.</p></article>
+<article class="publication" id="publication-09" aria-label="Chapitre"><span class="year">2020</span><p>« Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020.</p></article>
+<article class="publication" id="publication-10" aria-label="Article"><span class="year">2019</span><p>« Le satanisme comme mystique chez Huysmans », Revue Chameaux, no 11, 2019.</p></article>
+<article class="publication" id="publication-11" aria-label="Article"><span class="year">2018</span><p>« Mystique de la subversion de la Nature chez Huysmans », Bulletin de la Société J.-K. Huysmans, 2018.</p></article>
+<article class="publication" id="travail-01" aria-label="Chapitre"><span class="year"></span><p>« Les Strasbourgeois et la critique de l’idéalisme transcendantal », dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée », à paraître. Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF.</p></article>
+<article class="publication" id="travail-02" aria-label="Article"><span class="year"></span><p>« De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique » [titre provisoire], article en préparation pour le numéro thématique de la Revue de synthèse consacré au «platonisme dynamique en philosophie des mathématiques» ; contribution engagée, manuscrit attendu fin octobre 2026, parution annoncée pour décembre 2026.</p></article>
 </div>
-<div class="catalogue-feedback" data-filter-controls hidden><span id="publication-count" role="status" aria-live="polite"></span><button id="publication-reset" class="reset-button" type="button">Réinitialiser les filtres</button></div><div data-catalogue>
-<article class="publication" id="publication-01" data-publication data-theme="maths" data-status="paru">
-<div class="pub-meta"><span>2026</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
-<h2>The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery</h2>
-<div class="pub-venue">European Journal of Pragmatism and American Philosophy, 18/1, 2026.</div>
-<div class="pub-tools"><a class="text-link" href="https://doi.org/10.4000/16kmb" target="_blank" rel="noopener">Lire sur le site de la revue →</a>
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-01">Peter, Romain, « The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery », European Journal of Pragmatism and American Philosophy, 18/1, 2026. DOI : 10.4000/16kmb.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-01" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-02" data-publication data-theme="maths" data-status="paru">
-<div class="pub-meta"><span>2026</span><span aria-hidden="true">/</span><span>Compte rendu</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
-<h2>Albert Lautman philosophe. Des mathématiques à la Résistance</h2>
-<div class="pub-venue">compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-02">Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-02" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-03" data-publication data-theme="maths" data-status="paru">
-<div class="pub-meta"><span>2025</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
-<h2>Jean Cavaillès : la nécessité de l’action</h2>
-<div class="pub-venue">Cités, no 102, 2025/2, p. 13-20.</div>
-<div class="pub-tools"><a class="text-link" href="https://doi.org/10.3917/cite.102.0013" target="_blank" rel="noopener">Lire sur le site de la revue →</a>
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-03">Peter, Romain, « Jean Cavaillès : la nécessité de l’action », Cités, no 102, 2025/2, p. 13-20. DOI : 10.3917/cite.102.0013.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-03" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-04" data-publication data-theme="maths" data-status="paru">
-<div class="pub-meta"><span>2025</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
-<h2>Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti</h2>
-<div class="pub-venue">Philosophia Scientiæ, 29/1, 2025, p. 77-94.</div>
-<div class="pub-tools"><a class="text-link" href="https://doi.org/10.4000/13cnh" target="_blank" rel="noopener">Lire sur le site de la revue →</a>
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-04">Peter, Romain, « Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti », Philosophia Scientiæ, 29/1, 2025, p. 77-94. DOI : 10.4000/13cnh.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-04" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-05" data-publication data-theme="maths" data-status="paru">
-<div class="pub-meta"><span>2024</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
-<h2>Cavaillès et la “logique de la résistance”</h2>
-<div class="pub-venue">Cahiers philosophiques de Strasbourg, no 56, 2024.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-05">Peter, Romain, « Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-05" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-06" data-publication data-theme="phenomenologie" data-status="paru">
-<div class="pub-meta"><span>2024</span><span aria-hidden="true">/</span><span>Étude critique</span><span aria-hidden="true">/</span><span>Phénoménologie</span><span class="pub-status">Paru</span></div>
-<h2>Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle</h2>
-<div class="pub-venue">[étude critique], Revue philosophique de Louvain, 120/2, 2024.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-06">Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-06" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-07" data-publication data-theme="phenomenologie" data-status="paru">
-<div class="pub-meta"><span>2024</span><span aria-hidden="true">/</span><span>Édition de texte</span><span aria-hidden="true">/</span><span>Phénoménologie</span><span class="pub-status">Paru</span></div>
-<h2>Theobald Süss, “La conscience transcendantale”</h2>
-<div class="pub-venue">présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), Jean Héring. Phénoménologie et philosophie religieuse, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-07">Peter, Romain, « Theobald Süss, “La conscience transcendantale” », présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), Jean Héring. Phénoménologie et philosophie religieuse, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-07" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-12" data-publication data-theme="phenomenologie" data-status="paru">
-<div class="pub-meta"><span>2022</span><span aria-hidden="true">/</span><span>Billet de recherche</span><span aria-hidden="true">/</span><span>Phénoménologie</span><span class="pub-status">Paru</span></div>
-<h2>Découverte de deux lettres inédites de Husserl à la BNU</h2>
-<div class="pub-venue">Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-12">Peter, Romain, « Découverte de deux lettres inédites de Husserl à la BNU », Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-12" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-13" data-publication data-theme="litterature" data-status="paru">
-<div class="pub-meta"><span>2022</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Littérature</span><span class="pub-status">Paru</span></div>
-<h2>Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse</h2>
-<div class="pub-venue">Souffle de Perse, no 20, Fondation Saint-John Perse, juin 2022.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-13">Peter, Romain, « Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse », Souffle de Perse, no 20, Fondation Saint-John Perse, juin 2022.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-13" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-08" data-publication data-theme="litterature" data-status="paru">
-<div class="pub-meta"><span>2021</span><span aria-hidden="true">/</span><span>Chapitre</span><span aria-hidden="true">/</span><span>Littérature</span><span class="pub-status">Paru</span></div>
-<h2>Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature</h2>
-<div class="pub-venue">dans Poetics and Hermeneutics of Pain and Pleasure, Newcastle upon Tyne, Cambridge Scholars Publishing, 2021.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-08">Peter, Romain, « Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature », dans Poetics and Hermeneutics of Pain and Pleasure, Newcastle upon Tyne, Cambridge Scholars Publishing, 2021.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-08" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-09" data-publication data-theme="litterature" data-status="paru">
-<div class="pub-meta"><span>2020</span><span aria-hidden="true">/</span><span>Chapitre</span><span aria-hidden="true">/</span><span>Littérature</span><span class="pub-status">Paru</span></div>
-<h2>Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature</h2>
-<div class="pub-venue">dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-09">Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-09" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-10" data-publication data-theme="litterature" data-status="paru">
-<div class="pub-meta"><span>2019</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Littérature</span><span class="pub-status">Paru</span></div>
-<h2>Le satanisme comme mystique chez Huysmans</h2>
-<div class="pub-venue">Revue Chameaux, no 11, 2019.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-10">Peter, Romain, « Le satanisme comme mystique chez Huysmans », Revue Chameaux, no 11, 2019.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-10" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="publication-11" data-publication data-theme="litterature" data-status="paru">
-<div class="pub-meta"><span>2018</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Littérature</span><span class="pub-status">Paru</span></div>
-<h2>Mystique de la subversion de la Nature chez Huysmans</h2>
-<div class="pub-venue">Bulletin de la Société J.-K. Huysmans, 2018.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-11">Peter, Romain, « Mystique de la subversion de la Nature chez Huysmans », Bulletin de la Société J.-K. Huysmans, 2018.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-11" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="travail-01" data-publication data-theme="phenomenologie" data-status="a-paraitre">
-<div class="pub-meta"><span>Travail en cours</span><span aria-hidden="true">/</span><span>Chapitre</span><span aria-hidden="true">/</span><span>Phénoménologie</span><span class="pub-status">À paraître · accepté</span></div>
-<h2>Les Strasbourgeois et la critique de l’idéalisme transcendantal</h2>
-<div class="pub-venue">dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée », à paraître. Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-travail-01">Peter, Romain, « Les Strasbourgeois et la critique de l’idéalisme transcendantal », dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée », à paraître. Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF.</p><button class="copy-button" type="button" data-copy-citation="citation-travail-01" hidden>Copier la référence</button></details>
-</div></article>
-<article class="publication" id="travail-02" data-publication data-theme="maths" data-status="preparation">
-<div class="pub-meta"><span>Travail en cours</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">En préparation</span></div>
-<h2>De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique</h2>
-<div class="pub-venue">[titre provisoire], article en préparation pour le numéro thématique de la Revue de synthèse consacré au «platonisme dynamique en philosophie des mathématiques» ; contribution engagée, manuscrit attendu fin octobre 2026, parution annoncée pour décembre 2026.</div>
-<div class="pub-tools">
-<details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-travail-02">Peter, Romain, « De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique » [titre provisoire], article en préparation pour le numéro thématique de la Revue de synthèse consacré au «platonisme dynamique en philosophie des mathématiques» ; contribution engagée, manuscrit attendu fin octobre 2026, parution annoncée pour décembre 2026.</p><button class="copy-button" type="button" data-copy-citation="citation-travail-02" hidden>Copier la référence</button></details>
-</div></article></div>
-<p id="publication-empty" hidden>Aucune référence ne correspond à cette recherche. Essayez un autre terme ou réinitialisez les filtres.</p>
 ```

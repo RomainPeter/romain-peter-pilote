@@ -5,10 +5,6 @@ description: "Les médiations de la rationalité. Objectivation, historicité et
 toc: false
 ---
 
-::: {.page-kicker}
-THÈSE DE DOCTORAT · PHILOSOPHIE
-:::
-
 Thèse soutenue le **26 novembre 2026 à l’Université de Strasbourg**, sous la direction d’Édouard Mehl. Travail préparé au Centre de recherches en philosophie allemande et contemporaine (CRePhAC, UR 2326).
 
 
@@ -28,4 +24,4 @@ Enfin, et étudiant la pensée de Jules Vuillemin et en la ramenant à ses préc
 
 Notre thèse aboutit à l’idée d’une mathesis universalis impure, soit le fait qu’une rationalité qui est en réalité historiquement instituée en vienne à universaliser les conditions (techniques, cognitives) de son efficacité, et à se présenter comme capable de clôturer l’espace de la rationalité possible. Si nous l’appelons impure, ce n’est pas au sens où elle résulterait d’une faute morale commise par le penseur, mais au sens où elle devient aveugle à son historicité et à ses modes de constitution, desquels elle reste pourtant tributaires. Ainsi les résultats du régime spatial ne sont pas niés dans leur validité et leur efficacité; notre réflexion pointe seulement le passage illégitime d’une puissance située à une universalité illégitime. Il en résulte une conception différente de l’universel: il n’est pas un espace préalable où viendraient s’insérer toutes les rationalités effectives, mais il constitue un travail, toujours révisable, par lequel la raison construit des plans de comparabilité entre pratiques hétérogènes — ce qui implique d’être conscient qu’il s’agit de médiations et de traductions, et impose d’en expliciter les règles, et de mesurer les effets à corriger de telles comparaisons. La raison, en ce sens, ne doit pas aller vers un oubli et un détachement toujours plus grands par rapport à ses processus de constitution, mais elle doit en répondre. Nous finissons par proposer une conception des objectivations mathématiques qui s’éloigne d’une conception objectale pour faire de l’objectivité une stabilisation contextuelle des opérations, des normes et des démonstrations, qui pourra être amenée à rencontrer des obstructions (hantises) opératoires qui nécessiteront l’enrichissement et la production d’une nouvelle stabilisation contextuelle.
 
-[Recherches](recherches.qmd){.text-link}
+[Publications](index.qmd)

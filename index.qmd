@@ -1,53 +1,7 @@
 ---
-title: "Romain Peter"
-description: "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française."
-page-layout: full
+title: "Publications"
+description: "Publications — Romain Peter."
 toc: false
-body-classes: home
 ---
 
-::: {.home-hero}
-::: {.hero-main}
-# Romain Peter {.hero-title}
-
-::: {.identity-line}
-Docteur en philosophie
-:::
-
-## Les médiations de la rationalité
-
-*Objectivation, historicité et clôture dans la philosophie des mathématiques française.*
-
-::: {.hero-intro}
-Notre travail part d’un problème central que les mathématiques posent à la philosophie: comment est-il possible de concilier l’objectivité d’une science déductive avec l’historicité à travers laquelle cette science institue ses contenus ? Les mathématiques semblent en effet capables de se soustraire à la contingence de l’histoire, pour constituer une rationalité autonome, et apparemment détachée du temps historique.
-:::
-
-[Résumé de la thèse →](these.qmd){.text-link}
-:::
-
-::: {.hero-aside}
-::: {.aside-title}
-Thèse de doctorat
-:::
-
-Université de Strasbourg  
-26 novembre 2026
-
-::: {.aside-foot}
-Direction : Édouard Mehl  
-CRePhAC, UR 2326
-:::
-:::
-:::
-
-::: {.section-heading}
-## Publications
-
-[Toutes les publications →](publications.qmd){.text-link}
-:::
-
-{{< include _selected-publications.qmd >}}
-
-::: {.home-links}
-[Recherches](recherches.qmd) · [Communications](communications.qmd) · [Carnet](carnet.qmd)
-:::
+{{< include _catalogue.qmd >}}

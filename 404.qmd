@@ -3,7 +3,4 @@ title: "Page introuvable"
 toc: false
 ---
 
-Cette adresse ne correspond à aucune page du site.
-
-[Revenir à l’accueil](index.qmd){.btn .btn-primary}
-
+[Publications](index.qmd) · [Blog / labo](carnet.qmd)

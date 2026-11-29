@@ -1,6 +1,6 @@
 ---
-title: "Carnet"
-description: "Carnet de Romain Peter."
+title: "Blog / labo"
+description: "Blog / labo — Romain Peter."
 toc: false
 ---
 

@@ -2,57 +2,32 @@ project:
   type: website
   output-dir: _site
   render:
-    - '*.qmd'
+    - index.qmd
+    - publications.qmd
+    - carnet.qmd
+    - these.qmd
+    - 404.qmd
     - 'carnet/**/*.qmd'
   pre-render: python3 scripts/build_catalogue.py
   resources:
-    - data/
-    - assets/catalogue.js
-    - assets/favicon.svg
     - assets/publications.bib
 
 lang: fr
 website:
   title: Romain Peter
   site-url: https://romainpeter.github.io/romain-peter-pilote/
-  description: 'Romain Peter — Les médiations de la rationalité.'
-  favicon: assets/favicon.svg
-  navbar:
-    title: 'Romain Peter'
-    pinned: true
-    collapse-below: lg
-    left:
-      - href: recherches.qmd
-        text: Recherches
-      - href: publications.qmd
-        text: Publications
-      - href: communications.qmd
-        text: Communications
-      - href: carnet.qmd
-        text: Carnet
-  search:
-    location: navbar
-    type: overlay
-  page-footer:
-    left: '© Romain Peter · Philosophie et recherche'
-    right:
-      - text: Présentation
-        href: a-propos.qmd
-  back-to-top-navigation: true
+  description: 'Romain Peter — Publications et blog / labo.'
+  navbar: false
+  search: false
+  back-to-top-navigation: false
 
 format:
   html:
     theme: [cosmo, assets/theme.scss]
-    toc: true
-    toc-title: Dans cette page
-    toc-depth: 2
-    anchor-sections: true
-    smooth-scroll: true
-    link-external-newwindow: true
-    include-after-body: assets/after-body.html
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-icon: false
+    link-external-newwindow: false
+    include-before-body: assets/header.html
     html-math-method: katex
-    grid:
-      body-width: 760px
-      sidebar-width: 220px
-      margin-width: 180px
-
