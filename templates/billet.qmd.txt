@@ -1,0 +1,29 @@
+---
+title: "Titre du billet"
+description: "Une phrase qui précise le problème traité."
+date: 2026-11-29
+author: Romain Peter
+categories: [Philosophie des mathématiques]
+toc: true
+---
+
+Le problème, en quelques lignes.
+
+## Une première distinction
+
+Le développement du billet. Les notes s’écrivent ainsi.[^1]
+
+[^1]: Une référence ou une précision.
+
+## Une construction
+
+Les formules mathématiques sont disponibles : $f : X \to Y$.
+
+$$
+f(x)=y
+$$
+
+## Ce que cela établit
+
+La conclusion et ses limites.
+

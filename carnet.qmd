@@ -1,0 +1,25 @@
+---
+title: "Carnet"
+subtitle: "Un espace pour les recherches en train de se faire."
+description: "Le carnet de recherche de Romain Peter : notes, problèmes, lectures et constructions."
+toc: false
+---
+
+::: {.page-kicker}
+NOTES & EXPLORATIONS
+:::
+
+::: {.lead-text}
+Donner une forme publique à une question, à une construction, à une difficulté encore ouverte.
+:::
+
+Ce carnet accueillera des notes de lecture, des analyses de problèmes, des essais conceptuels et des comptes rendus d’expériences. Il prolongera les recherches présentées sur ce site, dans des formats plus libres que ceux des publications académiques.
+
+::: {.empty-state}
+### Le carnet s’ouvre ici.
+
+Les premiers billets seront publiés dans cet espace. En attendant, les axes de recherche et la bibliographie donnent accès aux travaux déjà constitués.
+
+[Explorer les recherches →](recherches.qmd){.text-link}
+:::
+

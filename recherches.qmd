@@ -1,0 +1,55 @@
+---
+title: "Recherches"
+subtitle: "Opérations, représentations, régimes de rationalité."
+description: "Les axes de recherche de Romain Peter en philosophie des mathématiques, phénoménologie et littérature."
+---
+
+::: {.page-kicker}
+PROBLÈMES & MÉTHODES
+:::
+
+::: {.lead-text}
+Les médiations ne sont pas de simples véhicules de la pensée. Elles contribuent à déterminer ce qui devient visible, comparable et démontrable.
+:::
+
+Mes recherches principales portent sur la manière dont les mathématiques instituent leurs objets et leurs normes d’intelligibilité. Elles interrogent le rapport entre la nécessité des résultats, l’histoire des pratiques et les formes de représentation qui rendent ces résultats disponibles.
+
+## Philosophie des mathématiques {#mathematiques}
+
+L’enquête prend pour centre la philosophie des mathématiques française, notamment **Jean Cavaillès, Albert Lautman et Jules Vuillemin**. Elle examine une difficulté commune : comment reconnaître la puissance d’une forme de rationalité sans convertir cette puissance située en mesure de toute intelligibilité possible ?
+
+Trois problèmes organisent ce travail :
+
+- **La nécessité et le devenir.** Distinguer les contraintes qui rendent une opération nécessaire dans une configuration donnée et la nécessité supposée de cette configuration elle-même.
+- **L’opération et sa représentation.** Comprendre ce qu’exige la stabilisation d’un trajet opératoire dans une figure, une écriture ou une structure.
+- **La comparaison et la clôture.** Examiner le passage d’un instrument local de classement à une table prétendument exhaustive des formes possibles de la rationalité.
+
+::: {.feature-note}
+### La thèse
+
+**Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française.**
+
+Soutenue à l’Université de Strasbourg le 26 novembre 2026, sous la direction d’Édouard Mehl. Préparée au CRePhAC, UR 2326.
+
+[Lire le résumé complet →](these.qmd){.text-link}
+:::
+
+## Phénoménologie et histoire des textes {#phenomenologie}
+
+Un deuxième ensemble de travaux concerne la constitution des idéalités mathématiques et la transmission de la phénoménologie. Il porte notamment sur **Husserl**, sur sa réception à Strasbourg et sur les rapports entre l’accès aux textes et l’accès aux objets en philosophie des mathématiques.
+
+L’établissement et la présentation d’un texte de **Theobald Süss**, l’étude de la pensée de **Dominique Pradelle** et les recherches sur les *Méditations cartésiennes* appartiennent à cet ensemble. Les textes, leur circulation et leur traduction constituent ici des opérations philosophiques à examiner à part entière.
+
+## Littérature, sensibilité et subversion {#litterature}
+
+Mes travaux littéraires explorent principalement **J.-K. Huysmans** : les rapports de l’artifice à la nature, la subversion, la mystique, le plaisir et la douleur. D’autres recherches portent sur **Francis Ponge et Saint-John Perse**, à travers les opérations d’écriture et de définition engagées dans leurs approches de l’oiseau.
+
+Ces travaux possèdent leur cohérence propre. Leur présence aux côtés de la philosophie des mathématiques rend visible l’étendue du parcours, sans supposer d’avance une identité de méthode entre les domaines.
+
+## Découverte et construction auxiliaire
+
+L’article *The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery* ouvre un autre point d’entrée dans la bibliographie : celui du raisonnement synthétique et de la découverte théorématique. Il est présenté dans la rubrique Publications, avec son DOI.
+
+[Consulter les publications](publications.qmd){.btn .btn-primary}
+[Voir les communications](communications.qmd){.secondary-link}
+

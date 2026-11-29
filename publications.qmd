@@ -1,0 +1,23 @@
+---
+title: "Publications"
+subtitle: "Articles, chapitres, éditions de textes et comptes rendus."
+description: "Bibliographie de Romain Peter : 13 publications parues et deux travaux en cours, en philosophie, phénoménologie et littérature."
+toc: false
+---
+
+::: {.page-kicker}
+BIBLIOGRAPHIE
+:::
+
+Les publications sont classées par année, des plus récentes aux plus anciennes. Les textes parus et les travaux en cours sont distingués dans chaque notice.
+
+::: {.download-links}
+[Exporter les références · BibTeX ↓](assets/publications.bib){.text-link download="publications-romain-peter.bib"}
+:::
+
+{{< include _catalogue.qmd >}}
+
+::: {.source-note}
+Notices établies à partir du document « Résumé et publications ». Les statuts des travaux en cours sont ceux indiqués dans ce document.
+:::
+

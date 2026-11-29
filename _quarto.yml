@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - '*.qmd'
+    - 'carnet/**/*.qmd'
+  pre-render: python3 scripts/build_catalogue.py
+  resources:
+    - data/
+    - assets/catalogue.js
+    - assets/favicon.svg
+    - assets/publications.bib
+
+lang: fr
+website:
+  title: Romain Peter
+  site-url: https://romainpeter.github.io/romain-peter-pilote/
+  description: 'Philosophie des mathématiques, phénoménologie et littérature. Travaux et carnet de recherche de Romain Peter.'
+  favicon: assets/favicon.svg
+  navbar:
+    title: 'Romain Peter'
+    pinned: true
+    collapse-below: lg
+    left:
+      - href: recherches.qmd
+        text: Recherches
+      - href: publications.qmd
+        text: Publications
+      - href: communications.qmd
+        text: Communications
+      - href: carnet.qmd
+        text: Carnet
+  search:
+    location: navbar
+    type: overlay
+  page-footer:
+    left: '© Romain Peter · Philosophie et recherche'
+    right:
+      - text: Présentation
+        href: a-propos.qmd
+  back-to-top-navigation: true
+
+format:
+  html:
+    theme: [cosmo, assets/theme.scss]
+    toc: true
+    toc-title: Dans cette page
+    toc-depth: 2
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-after-body: assets/after-body.html
+    html-math-method: katex
+    grid:
+      body-width: 860px
+      sidebar-width: 220px
+      margin-width: 220px
+

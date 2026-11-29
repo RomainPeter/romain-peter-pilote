@@ -1,0 +1,102 @@
+---
+title: "Romain Peter — Philosophie et recherche"
+description: "Docteur en philosophie. Recherches sur les médiations de la rationalité, l’histoire des mathématiques, la phénoménologie et la littérature."
+pagetitle: "Romain Peter — Philosophie et recherche"
+title-block-banner: false
+page-layout: full
+toc: false
+body-classes: home
+---
+
+::: {.home-hero}
+::: {.hero-main}
+::: {.page-kicker}
+PHILOSOPHIE · MATHÉMATIQUES · LITTÉRATURE
+:::
+
+# Les formes de la raison, à l’épreuve de leur histoire. {.hero-title}
+
+::: {.hero-intro}
+Je suis Romain Peter, docteur en philosophie. J’étudie les médiations par lesquelles une opération devient un objet de pensée : écritures, figures, structures et pratiques de lecture.
+:::
+
+::: {.hero-actions}
+[Explorer les recherches](recherches.qmd){.btn .btn-primary}
+[Parcourir les publications →](publications.qmd){.secondary-link}
+:::
+:::
+
+::: {.hero-aside}
+::: {.aside-symbol aria-hidden="true"}
+∗
+:::
+::: {.aside-title}
+Un problème directeur
+:::
+
+Comment une rationalité historiquement instituée peut-elle produire des vérités objectives ?
+
+::: {.aside-foot}
+De Cavaillès à Vuillemin, une enquête sur les conditions de l’intelligibilité mathématique.
+:::
+:::
+:::
+
+::: {.section-heading}
+## Trois champs, une attention aux formes
+
+[La démarche →](recherches.qmd){.text-link}
+:::
+
+::: {.research-grid}
+::: {.research-item}
+::: {.item-number}
+01 / PHILOSOPHIE DES MATHÉMATIQUES
+:::
+### Objectivation & historicité
+
+Les régimes de rationalité, leurs instruments et leurs limites. Cavaillès, Lautman, Vuillemin ; la nécessité, la structure et le devenir mathématique.
+
+[Découvrir cet axe →](recherches.qmd#mathematiques){.text-link}
+:::
+::: {.research-item}
+::: {.item-number}
+02 / PHÉNOMÉNOLOGIE
+:::
+### Textes & transmissions
+
+La constitution des idéalités, la réception de Husserl à Strasbourg et les médiations textuelles de la pensée philosophique.
+
+[Découvrir cet axe →](recherches.qmd#phenomenologie){.text-link}
+:::
+::: {.research-item}
+::: {.item-number}
+03 / LITTÉRATURE
+:::
+### Écriture & subversion
+
+Huysmans, les transformations de la nature et de la sensibilité ; les approches poétiques de l’oiseau chez Ponge et Saint-John Perse.
+
+[Découvrir cet axe →](recherches.qmd#litterature){.text-link}
+:::
+:::
+
+::: {.section-heading}
+## Parmi les publications
+
+[La bibliographie complète →](publications.qmd){.text-link}
+:::
+
+{{< include _selected-publications.qmd >}}
+
+::: {.thesis-band}
+::: {.page-kicker}
+THÈSE DE DOCTORAT · STRASBOURG · 2026
+:::
+## Les médiations de la rationalité
+
+Objectivation, historicité et clôture dans la philosophie des mathématiques française.
+
+[Lire le résumé de la thèse →](these.qmd){.text-link}
+:::
+
