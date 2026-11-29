@@ -41,7 +41,7 @@ def publication_card(item):
 
 controls = '''<div class="catalogue-controls" data-filter-controls hidden>
 <div class="filter-field"><label for="publication-search">Chercher dans les références</label><input id="publication-search" type="search" placeholder="Auteur, titre, revue…" autocomplete="off"></div>
-<div class="filter-field"><label for="publication-theme">Domaine</label><select id="publication-theme"><option value="">Tous les domaines</option value="maths">Philosophie des mathématiques</option><option value="phenomenologie">Phénoménologie</option><option value="litterature">Littérature</option></select></div>
+<div class="filter-field"><label for="publication-theme">Domaine</label><select id="publication-theme"><option value="">Tous les domaines</option><option value="maths">Philosophie des mathématiques</option><option value="phenomenologie">Phénoménologie</option><option value="litterature">Littérature</option></select></div>
 <div class="filter-field"><label for="publication-status">Statut</label><select id="publication-status"><option value="">Tous les statuts</option><option value="paru">Parus</option><option value="a-paraitre">À paraître · acceptés</option><option value="preparation">En préparation</option></select></div>
 </div>
 <div class="catalogue-feedback" data-filter-controls hidden><span id="publication-count" role="status" aria-live="polite"></span><button id="publication-reset" class="reset-button" type="button">Réinitialiser les filtres</button></div>'''
