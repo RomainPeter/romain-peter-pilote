@@ -15,7 +15,7 @@
 <article class="publication" id="publication-02" data-publication data-theme="maths" data-status="paru">
 <div class="pub-meta"><span>2026</span><span aria-hidden="true">/</span><span>Compte rendu</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">Paru</span></div>
 <h2>Albert Lautman philosophe. Des mathématiques à la Résistance</h2>
-<div class="pub-venue">Compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025. Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</div>
+<div class="pub-venue">compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</div>
 <div class="pub-tools">
 <details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-publication-02">Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.</p><button class="copy-button" type="button" data-copy-citation="citation-publication-02" hidden>Copier la référence</button></details>
 </div></article>
@@ -99,14 +99,14 @@
 <article class="publication" id="travail-01" data-publication data-theme="phenomenologie" data-status="a-paraitre">
 <div class="pub-meta"><span>Travail en cours</span><span aria-hidden="true">/</span><span>Chapitre</span><span aria-hidden="true">/</span><span>Phénoménologie</span><span class="pub-status">À paraître · accepté</span></div>
 <h2>Les Strasbourgeois et la critique de l’idéalisme transcendantal</h2>
-<div class="pub-venue">Dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée ». Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF selon le document source.</div>
+<div class="pub-venue">dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée », à paraître. Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF.</div>
 <div class="pub-tools">
 <details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-travail-01">Peter, Romain, « Les Strasbourgeois et la critique de l’idéalisme transcendantal », dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée », à paraître. Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF.</p><button class="copy-button" type="button" data-copy-citation="citation-travail-01" hidden>Copier la référence</button></details>
 </div></article>
 <article class="publication" id="travail-02" data-publication data-theme="maths" data-status="preparation">
 <div class="pub-meta"><span>Travail en cours</span><span aria-hidden="true">/</span><span>Article</span><span aria-hidden="true">/</span><span>Philosophie des mathématiques</span><span class="pub-status">En préparation</span></div>
 <h2>De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique</h2>
-<div class="pub-venue">Revue de synthèse, numéro thématique consacré au « platonisme dynamique en philosophie des mathématiques ». Titre provisoire ; contribution en préparation selon le document source.</div>
+<div class="pub-venue">[titre provisoire], article en préparation pour le numéro thématique de la Revue de synthèse consacré au «platonisme dynamique en philosophie des mathématiques» ; contribution engagée, manuscrit attendu fin octobre 2026, parution annoncée pour décembre 2026.</div>
 <div class="pub-tools">
 <details class="citation-details"><summary>Référence complète</summary><p class="citation-text" id="citation-travail-02">Peter, Romain, « De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique » [titre provisoire], article en préparation pour le numéro thématique de la Revue de synthèse consacré au «platonisme dynamique en philosophie des mathématiques» ; contribution engagée, manuscrit attendu fin octobre 2026, parution annoncée pour décembre 2026.</p><button class="copy-button" type="button" data-copy-citation="citation-travail-02" hidden>Copier la référence</button></details>
 </div></article></div>

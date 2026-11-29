@@ -1,18 +1,19 @@
 ---
-title: "Présentation"
-subtitle: "Romain Peter · Docteur en philosophie"
-description: "Présentation de Romain Peter et de ses recherches en philosophie des mathématiques, phénoménologie et littérature."
+title: "Romain Peter"
+description: "Romain Peter — Docteur en philosophie."
 toc: false
 ---
 
-Je suis docteur en philosophie de l’Université de Strasbourg. Ma thèse, *Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française*, a été soutenue le 26 novembre 2026 sous la direction d’Édouard Mehl, au terme d’un travail préparé au CRePhAC.
+Docteur en philosophie, Université de Strasbourg.
 
-Mes recherches portent principalement sur la philosophie des mathématiques française et sur les médiations qui rendent possibles l’objectivation, la comparaison et la transmission des contenus mathématiques. Elles s’attachent en particulier aux œuvres de Jean Cavaillès, Albert Lautman et Jules Vuillemin.
+## Thèse
 
-J’ai également publié des travaux sur la phénoménologie, la réception de Husserl à Strasbourg et la littérature, notamment sur Huysmans, Ponge et Saint-John Perse.
+*Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française.*
 
-Ce site réunit la présentation de ces recherches, la bibliographie et les communications. Le carnet ouvre un espace distinct pour leur prolongement et leur mise à l’épreuve.
+Soutenance : 26 novembre 2026.
+Direction : Édouard Mehl.
+Laboratoire de préparation : Centre de recherches en philosophie allemande et contemporaine (CRePhAC, UR 2326).
 
-[Lire le résumé de la thèse](these.qmd){.text-link}
+[Résumé →](these.qmd){.text-link}
 
-
+[Publications](publications.qmd) · [Communications](communications.qmd)

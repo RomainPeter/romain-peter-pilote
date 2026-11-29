@@ -1,55 +1,38 @@
 ---
 title: "Recherches"
-subtitle: "Opérations, représentations, régimes de rationalité."
-description: "Les axes de recherche de Romain Peter en philosophie des mathématiques, phénoménologie et littérature."
+description: "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française."
 ---
 
-::: {.page-kicker}
-PROBLÈMES & MÉTHODES
-:::
+## Les médiations de la rationalité {#mathematiques}
 
-::: {.lead-text}
-Les médiations ne sont pas de simples véhicules de la pensée. Elles contribuent à déterminer ce qui devient visible, comparable et démontrable.
-:::
+*Objectivation, historicité et clôture dans la philosophie des mathématiques française.*
 
-Mes recherches principales portent sur la manière dont les mathématiques instituent leurs objets et leurs normes d’intelligibilité. Elles interrogent le rapport entre la nécessité des résultats, l’histoire des pratiques et les formes de représentation qui rendent ces résultats disponibles.
+Notre travail part d’un problème central que les mathématiques posent à la philosophie: comment est-il possible de concilier l’objectivité d’une science déductive avec l’historicité à travers laquelle cette science institue ses contenus ? Les mathématiques semblent en effet capables de se soustraire à la contingence de l’histoire, pour constituer une rationalité autonome, et apparemment détachée du temps historique. C’est la raison pour laquelle les mathématiques ont interpellé la philosophie depuis les origines: par leur nécessité, leur stabilité opératoire et démonstrative, par leur cumulativité sans retours en arrière, elles offrent un modèle de choix pour toute philosophie de la raison. Cependant, l’objectivité mathématique ne peut s’affranchir de pratiques constitutives d’inscription, de figuration, de reprise, ce qui impose de ne pas penser l’objectivité comme résultat détaché, mais comme un processus comportant des conditions d’effectuation — et ces conditions participent à l’intelligibilité des contenus mathématiques, elles ne lui sont pas extérieures. La question est donc de savoir comment l’histoire participe à l’institution de cette objectivité.
 
-## Philosophie des mathématiques {#mathematiques}
+Nous soulignons que les médiations telles que l’écriture, la mise en figure, l’archivage, la mise en structure, ne sont pas de simples artefacts adventices qu’on pourrait tenir hors du cercle de l’intelligibilité mathématique: ce sont des moyens par lesquels les vérités mathématiques deviennent disponibles. Ce serait se tromper que de les considérer comme de simples véhicules neutres et interchangeables du sens, car ces médiations déterminent la lisibilité, règlent la fixation et la reprise du sens. En mathématiques, un acte ne peut devenir un objet de pensée public, partageable et cumulable qu’à condition de se détacher de l’acte singulier qui l’a institué initialement. Les médiations permettent une objectivation du contenu initial, mais impliquent une modification du rapport entre le résultat final et l’opération qui lui a donné lieu. Dans notre travail, nous baptisons régime de rationalité la configuration de médiation particulière qui rend certaines opérations visibles et lisibles, comparables, et justiciables d’une normativité donnée. Nous soutenons que l’histoire des mathématiques ne peut pas simplement être vue comme la succession de constructions théoriques, car elle implique également la transformation des régimes de rationalité qui règlent l’objectivation au sein des théories.
 
-L’enquête prend pour centre la philosophie des mathématiques française, notamment **Jean Cavaillès, Albert Lautman et Jules Vuillemin**. Elle examine une difficulté commune : comment reconnaître la puissance d’une forme de rationalité sans convertir cette puissance située en mesure de toute intelligibilité possible ?
+[Résumé intégral →](these.qmd){.text-link}
 
-Trois problèmes organisent ce travail :
+## Publications
 
-- **La nécessité et le devenir.** Distinguer les contraintes qui rendent une opération nécessaire dans une configuration donnée et la nécessité supposée de cette configuration elle-même.
-- **L’opération et sa représentation.** Comprendre ce qu’exige la stabilisation d’un trajet opératoire dans une figure, une écriture ou une structure.
-- **La comparaison et la clôture.** Examiner le passage d’un instrument local de classement à une table prétendument exhaustive des formes possibles de la rationalité.
+### Philosophie des mathématiques
 
-::: {.feature-note}
-### La thèse
+- [The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery](publications.qmd#publication-01)
+- [Albert Lautman philosophe. Des mathématiques à la Résistance](publications.qmd#publication-02)
+- [Jean Cavaillès : la nécessité de l’action](publications.qmd#publication-03)
+- [Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti](publications.qmd#publication-04)
+- [Cavaillès et la “logique de la résistance”](publications.qmd#publication-05)
 
-**Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française.**
+### Phénoménologie
 
-Soutenue à l’Université de Strasbourg le 26 novembre 2026, sous la direction d’Édouard Mehl. Préparée au CRePhAC, UR 2326.
+- [Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle](publications.qmd#publication-06)
+- [Theobald Süss, “La conscience transcendantale”](publications.qmd#publication-07)
+- [Découverte de deux lettres inédites de Husserl à la BNU](publications.qmd#publication-12)
 
-[Lire le résumé complet →](these.qmd){.text-link}
-:::
+### Littérature
 
-## Phénoménologie et histoire des textes {#phenomenologie}
-
-Un deuxième ensemble de travaux concerne la constitution des idéalités mathématiques et la transmission de la phénoménologie. Il porte notamment sur **Husserl**, sur sa réception à Strasbourg et sur les rapports entre l’accès aux textes et l’accès aux objets en philosophie des mathématiques.
-
-L’établissement et la présentation d’un texte de **Theobald Süss**, l’étude de la pensée de **Dominique Pradelle** et les recherches sur les *Méditations cartésiennes* appartiennent à cet ensemble. Les textes, leur circulation et leur traduction constituent ici des opérations philosophiques à examiner à part entière.
-
-## Littérature, sensibilité et subversion {#litterature}
-
-Mes travaux littéraires explorent principalement **J.-K. Huysmans** : les rapports de l’artifice à la nature, la subversion, la mystique, le plaisir et la douleur. D’autres recherches portent sur **Francis Ponge et Saint-John Perse**, à travers les opérations d’écriture et de définition engagées dans leurs approches de l’oiseau.
-
-Ces travaux possèdent leur cohérence propre. Leur présence aux côtés de la philosophie des mathématiques rend visible l’étendue du parcours, sans supposer d’avance une identité de méthode entre les domaines.
-
-## Découverte et construction auxiliaire
-
-L’article *The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery* ouvre un autre point d’entrée dans la bibliographie : celui du raisonnement synthétique et de la découverte théorématique. Il est présenté dans la rubrique Publications, avec son DOI.
-
-[Consulter les publications](publications.qmd){.btn .btn-primary}
-[Voir les communications](communications.qmd){.secondary-link}
-
+- [Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature](publications.qmd#publication-08)
+- [Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature](publications.qmd#publication-09)
+- [Le satanisme comme mystique chez Huysmans](publications.qmd#publication-10)
+- [Mystique de la subversion de la Nature chez Huysmans](publications.qmd#publication-11)
+- [Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse](publications.qmd#publication-13)

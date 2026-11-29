@@ -43,8 +43,7 @@ Les 13 publications parues, 2 travaux en cours et 19 communications proviennent
 du PDF fourni par Romain Peter. Les DOI présents dans le document ont été
 transformés en liens ; aucun DOI absent n’a été inventé. Les notices n’ont pas
 fait l’objet d’une vérification bibliographique externe. Le résumé de thèse
-est repris du document source ; les pages de présentation en proposent une
-synthèse éditoriale. Le rattachement au CRePhAC est présenté comme le cadre de
+est repris du document source ; les pages de présentation en reprennent des extraits sans reformulation. Le rattachement au CRePhAC est présenté comme le cadre de
 préparation de la thèse et non comme une nouvelle affiliation postdoctorale.
 
 ### Ajouter un billet
@@ -98,3 +97,11 @@ Aucune licence ouverte n’est attribuée aux publications sans décision de
 l’auteur et vérification des droits des éditeurs. Le projet publie uniquement des notices et des pages web. Aucun PDF du
 document source ni de la thèse n’est mis en ligne.
 
+
+## Ligne éditoriale
+
+Conserver les textes de Romain Peter : citations et extraits directs, titres
+et références du document source. Ne pas ajouter de slogans, de synthèses
+conceptuelles ni de prose de présentation sans texte fourni ou validation
+explicite. Les ajouts nécessaires se limitent aux libellés de navigation et
+aux informations factuelles de présentation. Aucun PDF n’est publié.

@@ -1,15 +1,7 @@
 ---
 title: "Communications"
-subtitle: "Colloques, séminaires, journées d’étude et rencontres."
-description: "Communications de Romain Peter, de 2018 à 2025 : philosophie des mathématiques, phénoménologie et littérature."
+description: "Communications — Romain Peter."
 toc: true
 ---
 
-::: {.page-kicker}
-INTERVENTIONS SCIENTIFIQUES
-:::
-
-Les dix-neuf interventions recensées ci-dessous reprennent les informations du document de présentation des travaux.
-
 {{< include _communications.qmd >}}
-

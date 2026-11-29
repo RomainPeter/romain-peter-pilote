@@ -22,12 +22,6 @@ def html_block(content):
 
 def publication_card(item):
     venue = item['venue']
-    # Keep the original full citation in the expandable reference. Avoid showing
-    # an elapsed submission deadline as a current announcement in the main card.
-    if item['status'] == 'preparation':
-        venue = 'Revue de synthèse, numéro thématique consacré au « platonisme dynamique en philosophie des mathématiques ». Titre provisoire ; contribution en préparation selon le document source.'
-    elif item['status'] == 'a-paraitre':
-        venue = 'Dans Inga Römer et Édouard Mehl (dir.), Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes, Paris, Presses universitaires de France, coll. « Épiméthée ». Chapitre accepté par les responsables scientifiques du volume, en cours de traitement éditorial chez PUF selon le document source.'
     venue = re.sub(r'\s*DOI\s*:\s*\S+\.?', '', venue).strip()
     year = str(item['year']) if item['year'] else 'Travail en cours'
     doi_link = f'<a class="text-link" href="https://doi.org/{e(item["doi"])}" target="_blank" rel="noopener">Lire sur le site de la revue →</a>' if item['doi'] else ''
@@ -49,7 +43,7 @@ ordered = sorted(PUBLICATIONS, key=lambda p: (p['year'] or 0), reverse=True)
 (ROOT/'_catalogue.qmd').write_text(html_block(controls + '<div data-catalogue>\n' + '\n'.join(publication_card(p) for p in ordered) + '</div>\n<p id="publication-empty" hidden>Aucune référence ne correspond à cette recherche. Essayez un autre terme ou réinitialisez les filtres.</p>'))
 
 selection=[]
-for pid in ['publication-01','publication-03','publication-04']:
+for pid in ['publication-01','publication-03','publication-04','publication-06','publication-09']:
     p = next(p for p in PUBLICATIONS if p['id']==pid)
     venue = re.sub(r'\s*DOI\s*:\s*\S+\.?', '', p['venue']).strip()
     selection.append(f'''<article class="selected-pub"><div class="pub-year">{p['year']}</div><div><h3><a href="publications.html#{p['id']}">{e(p['title'])}</a></h3><div class="pub-venue">{e(venue)}</div></div><a class="pub-arrow" href="publications.html#{p['id']}" aria-label="Voir la référence : {e(p['title'])}">→</a></article>''')

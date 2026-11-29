@@ -15,7 +15,7 @@ lang: fr
 website:
   title: Romain Peter
   site-url: https://romainpeter.github.io/romain-peter-pilote/
-  description: 'Philosophie des mathématiques, phénoménologie et littérature. Travaux et carnet de recherche de Romain Peter.'
+  description: 'Romain Peter — Les médiations de la rationalité.'
   favicon: assets/favicon.svg
   navbar:
     title: 'Romain Peter'
@@ -52,7 +52,7 @@ format:
     include-after-body: assets/after-body.html
     html-math-method: katex
     grid:
-      body-width: 860px
+      body-width: 760px
       sidebar-width: 220px
-      margin-width: 220px
+      margin-width: 180px
 
