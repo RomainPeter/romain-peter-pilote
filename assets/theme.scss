@@ -40,3 +40,9 @@ a:focus-visible { outline: 1px solid #555; outline-offset: 3px; }
   .publication { grid-template-columns: 31px minmax(0,1fr); gap: 10px; margin-bottom: 19px; }
 }
 @media print { .site-header { display: none; } #quarto-content { width: 100%; padding: 0; } }
+/* Bibliographic hierarchy: title first, reference details in muted grey. */
+.publication .pub-title { color: #801b06; }
+.publication .pub-title a { color: inherit; }
+.publication .pub-details { color: #706b69; }
+.publication .year { color: #706b69; }
+.publication em { font-style: italic; }
