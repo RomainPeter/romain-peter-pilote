@@ -5,16 +5,10 @@ publications filtrables, communications et carnet.
 
 ## Consulter le pilote
 
-Le dossier `apercu` livré dans l’archive contient le site déjà construit.
-Pour profiter de la recherche et des scripts sans les restrictions `file://`,
-ouvrez un terminal dans ce dossier et lancez :
+Le pilote est publié sur https://romainpeter.github.io/romain-peter-pilote/.
 
-```bash
-python3 -m http.server 8000
-```
-
-Sur Windows, si `python3` n’est pas disponible, utilisez `py -m http.server 8000`.
-Ouvrez ensuite http://localhost:8000.
+Le contenu est reconstruit et publié automatiquement à chaque modification de
+la branche `main`.
 
 ## Installer et travailler
 
@@ -72,7 +66,7 @@ Le workflow `.github/workflows/publish.yml` construit et déploie le site à
 chaque modification de `main`.
 
 1. Créer un dépôt GitHub public pour bénéficier de GitHub Pages gratuit.
-2. Y placer le contenu de ce projet **sans le dossier `apercu/`**.
+2. Y placer le contenu de ce projet.
 3. Dans **Settings → Pages → Build and deployment**, choisir **GitHub Actions**.
 4. Lancer le workflow « Publier le site Quarto » depuis l’onglet Actions,
    ou pousser une modification dans `main`.
@@ -90,8 +84,8 @@ Le site fonctionne avec un chemin de projet, par exemple
 `https://romainpeter.github.io/romain-peter-pilote/` : les liens internes
 utilisent des chemins relatifs. Aucun domaine payant n’est nécessaire.
 
-Après avoir fixé l’adresse définitive, renseigner `website.site-url` dans
-`_quarto.yml` pour obtenir les URL canoniques et le plan du site.
+L’adresse `website.site-url` est déjà renseignée dans `_quarto.yml`. La
+modifier si le site change de dépôt ou de domaine.
 
 ## Périmètre et droits
 
