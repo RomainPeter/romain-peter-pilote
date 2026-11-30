@@ -4,14 +4,26 @@
     "title": "Histoire et philosophie des mathématiques : deux années de dialogue et de travail à la croisée des méthodes",
     "venue": "journée d’hommage à Camille Rolland, Université de Bretagne Occidentale / Archives Henri-Poincaré, Brest, 3 octobre 2025.",
     "citation": "Peter, Romain, « Histoire et philosophie des mathématiques : deux années de dialogue et de travail à la croisée des méthodes », journée d’hommage à Camille Rolland, Université de Bretagne Occidentale / Archives Henri-Poincaré, Brest, 3 octobre 2025.",
-    "year": 2025
+    "year": 2025,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/histoire-philosophie-mathematiques-camille-rolland-2025.pdf"
+      }
+    ]
   },
   {
     "id": "communication-02",
     "title": "La traduction des Méditations comme vecteur d’appropriation de Husserl à Strasbourg",
     "venue": "colloque international « Lectures françaises des Méditations cartésiennes », Université de Strasbourg, 22 février 2024.",
     "citation": "Peter, Romain, « La traduction des Méditations comme vecteur d’appropriation de Husserl à Strasbourg », colloque international « Lectures françaises des Méditations cartésiennes », Université de Strasbourg, 22 février 2024.",
-    "year": 2024
+    "year": 2024,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/traduction-meditations-husserl-strasbourg-2024.pdf"
+      }
+    ]
   },
   {
     "id": "communication-03",
@@ -51,7 +63,13 @@
     "title": "Kant au-delà de Kant : l’historicité dans les démarches critiques de Cassirer et Vuillemin",
     "venue": "journée d’études « Cassirer et l’histoire », Université de Strasbourg, 24 mars 2023.",
     "citation": "Peter, Romain, « Kant au-delà de Kant : l’historicité dans les démarches critiques de Cassirer et Vuillemin », journée d’études « Cassirer et l’histoire », Université de Strasbourg, 24 mars 2023.",
-    "year": 2023
+    "year": 2023,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/kant-historicite-cassirer-vuillemin-2023.pdf"
+      }
+    ]
   },
   {
     "id": "communication-07",
@@ -85,7 +103,13 @@
     "title": "Laure, l’intransigeance sacrée",
     "venue": "atelier PhilosophEs aux féminins, Université Paris 1 Panthéon-Sorbonne, 6 avril 2022.",
     "citation": "Peter, Romain, « Laure, l’intransigeance sacrée », atelier PhilosophEs aux féminins, Université Paris 1 Panthéon-Sorbonne, 6 avril 2022.",
-    "year": 2022
+    "year": 2022,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/laure-intransigeance-sacree-2022.pdf"
+      }
+    ]
   },
   {
     "id": "communication-11",
@@ -113,7 +137,13 @@
     "title": "La gestuelle mathématique : réorganiser pratiques et savoirs",
     "venue": "congrès de la Société suisse de philosophie, « Savoir – Pouvoir – Agir », 27-29 août 2021.",
     "citation": "Peter, Romain, « La gestuelle mathématique : réorganiser pratiques et savoirs », congrès de la Société suisse de philosophie, « Savoir – Pouvoir – Agir », 27-29 août 2021.",
-    "year": 2021
+    "year": 2021,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/gestuelle-mathematique-2021.pdf"
+      }
+    ]
   },
   {
     "id": "communication-15",
@@ -187,6 +217,31 @@
       {
         "label": "Texte (PDF)",
         "url": "assets/textes/pascal-celine.pdf"
+      }
+    ]
+  },
+  {
+    "id": "other-writing-02",
+    "kind": "Mémoire de master 2",
+    "title": "Le moi introuvable et le sujet de la morale : Pascal, face à Descartes et Augustin",
+    "citation": "Le moi introuvable et le sujet de la morale : Pascal, face à Descartes et Augustin. Mémoire de master 2, sous la direction d’Édouard Mehl, Université de Strasbourg, 2013-2014.",
+    "year": 2014,
+    "documents": [
+      {
+        "label": "Mémoire complet (PDF)",
+        "url": "assets/textes/memoire-m2-moi-sujet-morale-2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "other-writing-03",
+    "kind": "Autre écrit",
+    "title": "« Je ne peux croire qu’à un Dieu qui saurait danser » : Nietzsche, Céline",
+    "citation": "« Je ne peux croire qu’à un Dieu qui saurait danser » : Nietzsche, Céline",
+    "documents": [
+      {
+        "label": "Texte (PDF)",
+        "url": "assets/textes/dieu-danse-nietzsche-celine.pdf"
       }
     ]
   }
