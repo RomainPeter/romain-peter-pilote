@@ -26,6 +26,12 @@
     "italics": [
       "Albert Lautman philosophe. Des mathématiques à la Résistance",
       "Revue d’histoire des sciences"
+    ],
+    "documents": [
+      {
+        "label": "Lire sur Cairn",
+        "url": "https://shs.cairn.info/revue-d-histoire-des-sciences-2026-1-page-174?lang=fr"
+      }
     ]
   },
   {
@@ -295,6 +301,42 @@
       {
         "label": "Article (PDF)",
         "url": "assets/textes/celine-diagnostiquer-crise-sociale-2019.pdf"
+      }
+    ]
+  },
+  {
+    "id": "publication-15",
+    "title": "Contribution à « Céline’s Big Band. D’un lecteur l’autre »",
+    "venue": "sous la direction d’Émeric Cian-Grangé, Éditions Pierre-Guillaume de Roux, 2015.",
+    "year": 2015,
+    "kind": "Contribution à un ouvrage collectif",
+    "status": "paru",
+    "citation": "Peter, Romain, Contribution à « Céline’s Big Band. D’un lecteur l’autre », sous la direction d’Émeric Cian-Grangé, Éditions Pierre-Guillaume de Roux, 2015.",
+    "italics": [
+      "Céline’s Big Band. D’un lecteur l’autre"
+    ],
+    "documents": [
+      {
+        "label": "Couverture du volume (PDF)",
+        "url": "assets/textes/celines-big-band-couverture.pdf"
+      }
+    ]
+  },
+  {
+    "id": "publication-16",
+    "title": "A-t-on empaillé l’animal Céline ?",
+    "venue": "Bulletin célinien, octobre 2013.",
+    "year": 2013,
+    "kind": "Article",
+    "status": "paru",
+    "citation": "Peter, Romain, « A-t-on empaillé l’animal Céline ? », Bulletin célinien, octobre 2013.",
+    "italics": [
+      "Bulletin célinien"
+    ],
+    "documents": [
+      {
+        "label": "Article (PDF)",
+        "url": "assets/textes/empailler-animal-celine-2013.pdf"
       }
     ]
   }
