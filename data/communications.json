@@ -76,7 +76,13 @@
     "title": "Genèse des structures : Cavaillès à Strasbourg, entre Bourbaki et Gueroult",
     "venue": "colloque « Jean Cavaillès et son milieu intellectuel », KU Leuven, 20-21 janvier 2023.",
     "citation": "Peter, Romain, « Genèse des structures : Cavaillès à Strasbourg, entre Bourbaki et Gueroult », colloque « Jean Cavaillès et son milieu intellectuel », KU Leuven, 20-21 janvier 2023.",
-    "year": 2023
+    "year": 2023,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/genese-structures-cavailles-strasbourg-2023.pdf"
+      }
+    ]
   },
   {
     "id": "communication-08",
@@ -242,6 +248,30 @@
       {
         "label": "Texte (PDF)",
         "url": "assets/textes/dieu-danse-nietzsche-celine.pdf"
+      }
+    ]
+  },
+  {
+    "id": "other-writing-04",
+    "kind": "Texte de travail",
+    "title": "Ressusciter la méthode des structures comme philosophie du geste. De Gueroult à Châtelet, et retour",
+    "citation": "Ressusciter la méthode des structures comme philosophie du geste. De Gueroult à Châtelet, et retour.",
+    "documents": [
+      {
+        "label": "Version de travail (PDF)",
+        "url": "assets/textes/ressusciter-methode-structures-gueroult-chatelet-draft.pdf"
+      }
+    ]
+  },
+  {
+    "id": "other-writing-05",
+    "kind": "Texte de travail",
+    "title": "De la méthode pour une critique du rapport entre philosophie et mathématiques",
+    "citation": "De la méthode pour une critique du rapport entre philosophie et mathématiques.",
+    "documents": [
+      {
+        "label": "Version de travail (PDF)",
+        "url": "assets/textes/methode-critique-philosophie-mathematiques-draft.pdf"
       }
     ]
   }

@@ -40,6 +40,12 @@
     "doi": "10.3917/cite.102.0013",
     "italics": [
       "Cités"
+    ],
+    "documents": [
+      {
+        "label": "Lire sur Cairn",
+        "url": "https://shs.cairn.info/revue-cites-2025-2-page-13?lang=fr"
+      }
     ]
   },
   {
@@ -74,6 +80,16 @@
     "doi": null,
     "italics": [
       "Cahiers philosophiques de Strasbourg"
+    ],
+    "documents": [
+      {
+        "label": "Texte (PDF, CC BY-NC-SA 4.0)",
+        "url": "assets/textes/cavailles-logique-resistance-2024.pdf"
+      },
+      {
+        "label": "Licence CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      }
     ]
   },
   {
@@ -212,6 +228,13 @@
     "doi": null,
     "italics": [
       "Souffle de Perse"
+    ],
+    "url": "https://fondationsaintjohnperse.fr/ecrire-definir-etre-une-chose-legere/",
+    "documents": [
+      {
+        "label": "Couverture et sommaire du numéro (PDF)",
+        "url": "assets/textes/souffle-de-perse-20-couverture-sommaire.pdf"
+      }
     ]
   },
   {
@@ -255,6 +278,24 @@
     "url": "these.html",
     "italics": [
       "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française"
+    ]
+  },
+  {
+    "id": "publication-14",
+    "title": "Louis-Ferdinand Céline : diagnostiquer la crise sociale",
+    "venue": "Zone Critique, no 1, octobre 2019.",
+    "year": 2019,
+    "kind": "Article",
+    "status": "paru",
+    "citation": "Peter, Romain, « Louis-Ferdinand Céline : diagnostiquer la crise sociale », Zone Critique, no 1, octobre 2019.",
+    "italics": [
+      "Zone Critique"
+    ],
+    "documents": [
+      {
+        "label": "Article (PDF)",
+        "url": "assets/textes/celine-diagnostiquer-crise-sociale-2019.pdf"
+      }
     ]
   }
 ]
