@@ -11,9 +11,7 @@
     "doi": "10.4000/16kmb",
     "italics": [
       "European Journal of Pragmatism and American Philosophy"
-    ],
-    "group_year": 2026,
-    "order": 10
+    ]
   },
   {
     "id": "publication-02",
@@ -28,9 +26,7 @@
     "italics": [
       "Albert Lautman philosophe. Des mathématiques à la Résistance",
       "Revue d’histoire des sciences"
-    ],
-    "group_year": 2026,
-    "order": 10
+    ]
   },
   {
     "id": "publication-03",
@@ -44,9 +40,7 @@
     "doi": "10.3917/cite.102.0013",
     "italics": [
       "Cités"
-    ],
-    "group_year": 2025,
-    "order": 10
+    ]
   },
   {
     "id": "publication-04",
@@ -60,9 +54,7 @@
     "doi": "10.4000/13cnh",
     "italics": [
       "Philosophia Scientiæ"
-    ],
-    "group_year": 2025,
-    "order": 10
+    ]
   },
   {
     "id": "publication-05",
@@ -76,9 +68,7 @@
     "doi": null,
     "italics": [
       "Cahiers philosophiques de Strasbourg"
-    ],
-    "group_year": 2024,
-    "order": 10
+    ]
   },
   {
     "id": "publication-06",
@@ -92,9 +82,7 @@
     "doi": null,
     "italics": [
       "Revue philosophique de Louvain"
-    ],
-    "group_year": 2024,
-    "order": 10
+    ]
   },
   {
     "id": "publication-07",
@@ -108,9 +96,7 @@
     "doi": null,
     "italics": [
       "Jean Héring. Phénoménologie et philosophie religieuse"
-    ],
-    "group_year": 2024,
-    "order": 10
+    ]
   },
   {
     "id": "publication-08",
@@ -125,9 +111,7 @@
     "italics": [
       "Against Nature",
       "Poetics and Hermeneutics of Pain and Pleasure"
-    ],
-    "group_year": 2021,
-    "order": 10
+    ]
   },
   {
     "id": "publication-09",
@@ -142,9 +126,7 @@
     "italics": [
       "Against Nature",
       "(In)digestion in Literature and Film. A Transcultural Approach"
-    ],
-    "group_year": 2020,
-    "order": 10
+    ]
   },
   {
     "id": "publication-10",
@@ -158,9 +140,7 @@
     "doi": null,
     "italics": [
       "Revue Chameaux"
-    ],
-    "group_year": 2019,
-    "order": 10
+    ]
   },
   {
     "id": "publication-11",
@@ -174,9 +154,7 @@
     "doi": null,
     "italics": [
       "Bulletin de la Société J.-K. Huysmans"
-    ],
-    "group_year": 2018,
-    "order": 10
+    ]
   },
   {
     "id": "publication-12",
@@ -190,9 +168,7 @@
     "doi": null,
     "italics": [
       "Lieu de recherche"
-    ],
-    "group_year": 2022,
-    "order": 10
+    ]
   },
   {
     "id": "publication-13",
@@ -206,9 +182,7 @@
     "doi": null,
     "italics": [
       "Souffle de Perse"
-    ],
-    "group_year": 2022,
-    "order": 10
+    ]
   },
   {
     "id": "travail-01",
@@ -222,9 +196,7 @@
     "doi": null,
     "italics": [
       "Le tournant phénoménologique de la philosophie française. Lectures critiques des Méditations cartésiennes"
-    ],
-    "group_year": 2026,
-    "order": 1
+    ]
   },
   {
     "id": "travail-02",
@@ -238,9 +210,7 @@
     "doi": null,
     "italics": [
       "Revue de synthèse"
-    ],
-    "group_year": 2026,
-    "order": 2
+    ]
   },
   {
     "id": "these-2026",
@@ -255,8 +225,6 @@
     "url": "these.html",
     "italics": [
       "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française"
-    ],
-    "group_year": 2026,
-    "order": 0
+    ]
   }
 ]
