@@ -5,7 +5,7 @@ import json
 
 ROOT = Path(__file__).resolve().parents[1]
 items = json.loads((ROOT / 'data/publications.json').read_text())
-ordered = sorted(items, key=lambda item: item.get('year') or 0, reverse=True)
+ordered = sorted(items, key=lambda item: (item.get('group_year') or item.get('year') or 0, -item.get('order', 10)), reverse=True)
 
 
 def render_piece(source, item):
@@ -32,27 +32,34 @@ def render_piece(source, item):
     return ''.join(rendered)
 
 
-rows = []
+groups = {}
 for item in ordered:
-    citation = item['citation'].removeprefix('Peter, Romain, ')
-    title = item['title']
-    title_start = citation.find(title)
-    if title_start < 0:
-        raise ValueError(f"Titre absent de la notice : {item['id']}")
-    title_end = title_start + len(title)
-    before, title_text, after = citation[:title_start], citation[title_start:title_end], citation[title_end:]
-    url = item.get('url') or ('https://doi.org/' + item['doi'] if item.get('doi') else None)
-    rendered_title = render_piece(title_text, item)
-    if url:
-        rendered_title = '<a href="' + escape(url, quote=True) + '">' + rendered_title + '</a>'
-    text = '<span class="pub-details">' + render_piece(before, item) + '</span>'
-    text += '<span class="pub-title">' + rendered_title + '</span>'
-    text += '<span class="pub-details">' + render_piece(after, item) + '</span>'
-    year = str(item['year']) if item.get('year') else ''
-    label = ' aria-label="' + escape(item['kind'], quote=True) + '"'
-    rows.append('<article class="publication" id="' + escape(item['id']) + '"' + label + '><span class="year">' + year + '</span><p>' + text + '</p></article>')
-(ROOT / '_catalogue.qmd').write_text('```{=html}\n<div class="publication-list">\n' + '\n'.join(rows) + '\n</div>\n```\n')
+    group_year = item.get('group_year') or item.get('year')
+    groups.setdefault(group_year, []).append(item)
 
+rows = []
+for group_year, group_items in groups.items():
+    entries = []
+    for item in group_items:
+        citation = item['citation'].removeprefix('Peter, Romain, ')
+        title = item['title']
+        title_start = citation.find(title)
+        if title_start < 0:
+            raise ValueError(f"Titre absent de la notice : {item['id']}")
+        title_end = title_start + len(title)
+        before, title_text, after = citation[:title_start], citation[title_start:title_end], citation[title_end:]
+        url = item.get('url') or ('https://doi.org/' + item['doi'] if item.get('doi') else None)
+        rendered_title = render_piece(title_text, item)
+        if url:
+            rendered_title = '<a href="' + escape(url, quote=True) + '">' + rendered_title + '</a>'
+        text = '<span class="pub-details">' + render_piece(before, item) + '</span>'
+        text += '<span class="pub-title">' + rendered_title + '</span>'
+        text += '<span class="pub-details">' + render_piece(after, item) + '</span>'
+        label = ' aria-label="' + escape(item['kind'], quote=True) + '"'
+        entries.append('<article class="publication" id="' + escape(item['id']) + '"' + label + '><p>' + text + '</p></article>')
+    year = escape(str(group_year)) if group_year else ''
+    rows.append('<section class="publication-year" aria-label="' + year + '"><span class="year">' + year + '</span><div class="year-publications">' + ''.join(entries) + '</div></section>')
+(ROOT / '_catalogue.qmd').write_text('```{=html}\n<div class="publication-list">\n' + '\n'.join(rows) + '\n</div>\n```\n')
 
 def bib(value):
     return str(value).replace('&',r'\&').replace('%',r'\%')
