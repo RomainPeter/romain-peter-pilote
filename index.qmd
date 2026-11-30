@@ -1,7 +1,18 @@
 ---
 title: "Publications"
-description: "Publications — Romain Peter."
+description: "Publications, communications et autres écrits — Romain Peter."
+body-classes: no-title-block
 toc: false
 ---
 
+::: {.panel-tabset}
+
+## Publications
+
 {{< include _catalogue.qmd >}}
+
+## Communications et autres écrits
+
+{{< include _communications.qmd >}}
+
+:::

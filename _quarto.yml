@@ -10,6 +10,7 @@ project:
   pre-render: python3 scripts/build_catalogue.py
   resources:
     - assets/publications.bib
+    - assets/textes/**
 
 lang: fr
 website:

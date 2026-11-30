@@ -1,89 +1,11 @@
-## 2025
-
 ```{=html}
-<article class="communication" id="communication-01"><h3>Histoire et philosophie des mathématiques : deux années de dialogue et de travail à la croisée des méthodes</h3><p>journée d’hommage à Camille Rolland, Université de Bretagne Occidentale / Archives Henri-Poincaré, Brest, 3 octobre 2025.</p></article>
-```
-
-## 2024
-
-```{=html}
-<article class="communication" id="communication-02"><h3>La traduction des Méditations comme vecteur d’appropriation de Husserl à Strasbourg</h3><p>colloque international « Lectures françaises des Méditations cartésiennes », Université de Strasbourg, 22 février 2024.</p></article>
-```
-
-## 2023
-
-```{=html}
-<article class="communication" id="communication-03"><h3>The Practice of Conceptual Philosophers of Mathematics</h3><p>15e colloque français de philosophie des mathématiques / French PhilMath Workshop, Sorbonne Université et Université Paris Cité, 18-20 octobre 2023.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-04"><h3>Problème du rapport aux textes et aux objets en histoire des mathématiques : de Husserl à Vinciguerra</h3><p>séminaire des doctorants en phénoménologie « L’Origine de la géométrie d’Edmund Husserl et son héritage », Université Paris 1 Panthéon-Sorbonne / Archives Husserl de Paris / ENS Ulm, 3 juin 2023.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-05"><h3>Le contexte strasbourgeois de la réception de Husserl et la genèse des Méditations cartésiennes</h3><p>séminaire « Jean Héring et la première réception de la phénoménologie en France », Archives Husserl de Paris, ENS Ulm, 12 mai 2023.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-06"><h3>Kant au-delà de Kant : l’historicité dans les démarches critiques de Cassirer et Vuillemin</h3><p>journée d’études « Cassirer et l’histoire », Université de Strasbourg, 24 mars 2023.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-07"><h3>Genèse des structures : Cavaillès à Strasbourg, entre Bourbaki et Gueroult</h3><p>colloque « Jean Cavaillès et son milieu intellectuel », KU Leuven, 20-21 janvier 2023.</p></article>
-```
-
-## 2022
-
-```{=html}
-<article class="communication" id="communication-08"><h3>Les imaginaires : émergence historique et problèmes philosophiques. Vaihinger, Husserl, Cavaillès</h3><p>groupe IREM Strasbourg « Histoire des mathématiques », 16 juin 2022.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-09"><h3>Du critère esthétique en mathématiques</h3><p>journée doctorale « L’esthétique dans tous ses états », Université de Strasbourg, 19 avril 2022.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-10"><h3>Laure, l’intransigeance sacrée</h3><p>atelier PhilosophEs aux féminins, Université Paris 1 Panthéon-Sorbonne, 6 avril 2022.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-11"><h3>La philosophie à l’épreuve de l’histoire des mathématiques</h3><p>présentation des travaux de thèse en cours, Archives Henri-Poincaré, Université de Lorraine, 11 mars 2022.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-12"><h3>Animation de la table ronde · L’opportunisme biologique</h3><p>avec Bruno Latour, Gilles Clément et Jérôme Gaillardet, forum Ça part de là. Vivre autrement, Lons-le-Saunier, 14 mai 2022.</p></article>
-```
-
-## 2021
-
-```{=html}
-<article class="communication" id="communication-13"><h3>La philosophie à l’épreuve de l’histoire des mathématiques</h3><p>séminaire doctoral du CRePhAC, Faculté de philosophie, Université de Strasbourg, 8 novembre 2021.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-14"><h3>La gestuelle mathématique : réorganiser pratiques et savoirs</h3><p>congrès de la Société suisse de philosophie, « Savoir – Pouvoir – Agir », 27-29 août 2021.</p></article>
-```
-
-## 2019
-
-```{=html}
-<article class="communication" id="communication-15"><h3>The Essence of Travel Revealed by Its Parody in Huysmans’ Against Nature</h3><p>Narratives of Displacement International Conference, London Centre for Interdisciplinary Research, St Anne’s College, University of Oxford, 26 octobre 2019.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-16"><h3>Tales of Evil: Ontology, Time and Discourse in Barbey d’Aurevilly’s Diaboliques</h3><p>Narratives of Temporality: Continuities, Discontinuities, Ruptures International Conference, London Centre for Interdisciplinary Research, University of Cambridge, 27 juillet 2019.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-17"><h3>Boredom or Disgust: the Hypersensitivity Dilemma in Huysmans’ Against Nature</h3><p>Philosophy Graduate Conference: Death, Decay, and Disgust, DePaul University, Chicago, 26 janvier 2019.</p></article>
-```
-
-## 2018
-
-```{=html}
-<article class="communication" id="communication-18"><h3>Mystique de la subversion de la Nature chez Huysmans</h3><p>Writing Nature Graduate Student Conference, Department of French and Francophone Studies, University of California, Los Angeles, 18 octobre 2018.</p></article>
-```
-
-```{=html}
-<article class="communication" id="communication-19"><h3>Writing and Being Elusive Things: Poetical Approaches of Birds in Saint-John Perse and Francis Ponge</h3><p>Literary Birds Conference, Durham University, 11 octobre 2018.</p></article>
+<div class="publication-list communication-list">
+<section class="publication-year communication-year" aria-label="2025"><span class="year">2025</span><div class="year-publications"><article class="publication" id="communication-01" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Histoire et philosophie des mathématiques : deux années de dialogue et de travail à la croisée des méthodes</span><span class="pub-details"> », journée d’hommage à Camille Rolland, Université de Bretagne Occidentale / Archives Henri-Poincaré, Brest, 3 octobre 2025.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2024"><span class="year">2024</span><div class="year-publications"><article class="publication" id="communication-02" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">La traduction des Méditations comme vecteur d’appropriation de Husserl à Strasbourg</span><span class="pub-details"> », colloque international « Lectures françaises des Méditations cartésiennes », Université de Strasbourg, 22 février 2024.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2023"><span class="year">2023</span><div class="year-publications"><article class="publication" id="communication-03" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">The Practice of Conceptual Philosophers of Mathematics</span><span class="pub-details"> », 15e colloque français de philosophie des mathématiques / French PhilMath Workshop, Sorbonne Université et Université Paris Cité, 18-20 octobre 2023.</span><span class="document-link"><a href="assets/textes/the-practice-of-conceptual-philosophers-2023.pdf">Texte de la communication (PDF)</a></span></p></article><article class="publication" id="communication-04" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Problème du rapport aux textes et aux objets en histoire des mathématiques : de Husserl à Vinciguerra</span><span class="pub-details"> », séminaire des doctorants en phénoménologie « L’Origine de la géométrie d’Edmund Husserl et son héritage », Université Paris 1 Panthéon-Sorbonne / Archives Husserl de Paris / ENS Ulm, 3 juin 2023.</span><span class="document-link"><a href="assets/textes/probleme-rapport-textes-objets-2023.pdf">Texte de la communication (PDF)</a></span></p></article><article class="publication" id="communication-05" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Le contexte strasbourgeois de la réception de Husserl et la genèse des Méditations cartésiennes</span><span class="pub-details"> », séminaire « Jean Héring et la première réception de la phénoménologie en France », Archives Husserl de Paris, ENS Ulm, 12 mai 2023.</span></p></article><article class="publication" id="communication-06" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Kant au-delà de Kant : l’historicité dans les démarches critiques de Cassirer et Vuillemin</span><span class="pub-details"> », journée d’études « Cassirer et l’histoire », Université de Strasbourg, 24 mars 2023.</span></p></article><article class="publication" id="communication-07" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Genèse des structures : Cavaillès à Strasbourg, entre Bourbaki et Gueroult</span><span class="pub-details"> », colloque « Jean Cavaillès et son milieu intellectuel », KU Leuven, 20-21 janvier 2023.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2022"><span class="year">2022</span><div class="year-publications"><article class="publication" id="communication-08" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Les imaginaires : émergence historique et problèmes philosophiques. Vaihinger, Husserl, Cavaillès</span><span class="pub-details"> », groupe IREM Strasbourg « Histoire des mathématiques », 16 juin 2022.</span></p></article><article class="publication" id="communication-09" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Du critère esthétique en mathématiques</span><span class="pub-details"> », journée doctorale « L’esthétique dans tous ses états », Université de Strasbourg, 19 avril 2022.</span></p></article><article class="publication" id="communication-10" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Laure, l’intransigeance sacrée</span><span class="pub-details"> », atelier PhilosophEs aux féminins, Université Paris 1 Panthéon-Sorbonne, 6 avril 2022.</span></p></article><article class="publication" id="communication-11" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">La philosophie à l’épreuve de l’histoire des mathématiques</span><span class="pub-details"> », présentation des travaux de thèse en cours, Archives Henri-Poincaré, Université de Lorraine, 11 mars 2022.</span></p></article><article class="publication" id="communication-12" aria-label="Communication"><p><span class="pub-details">animation de la table ronde « </span><span class="pub-title">L’opportunisme biologique</span><span class="pub-details"> », avec Bruno Latour, Gilles Clément et Jérôme Gaillardet, forum Ça part de là. Vivre autrement, Lons-le-Saunier, 14 mai 2022.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2021"><span class="year">2021</span><div class="year-publications"><article class="publication" id="communication-13" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">La philosophie à l’épreuve de l’histoire des mathématiques</span><span class="pub-details"> », séminaire doctoral du CRePhAC, Faculté de philosophie, Université de Strasbourg, 8 novembre 2021.</span></p></article><article class="publication" id="communication-14" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">La gestuelle mathématique : réorganiser pratiques et savoirs</span><span class="pub-details"> », congrès de la Société suisse de philosophie, « Savoir – Pouvoir – Agir », 27-29 août 2021.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2019"><span class="year">2019</span><div class="year-publications"><article class="publication" id="communication-15" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">The Essence of Travel Revealed by Its Parody in Huysmans’ Against Nature</span><span class="pub-details"> », Narratives of Displacement International Conference, London Centre for Interdisciplinary Research, St Anne’s College, University of Oxford, 26 octobre 2019.</span><span class="document-link"><a href="assets/textes/essence-of-travel-2019.pdf">Texte de la communication (PDF)</a></span></p></article><article class="publication" id="communication-16" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Tales of Evil: Ontology, Time and Discourse in Barbey d’Aurevilly’s Diaboliques</span><span class="pub-details"> », Narratives of Temporality: Continuities, Discontinuities, Ruptures International Conference, London Centre for Interdisciplinary Research, University of Cambridge, 27 juillet 2019.</span><span class="document-link"><a href="assets/textes/tales-of-evil-2019.pdf">Texte de la communication (PDF)</a></span></p></article><article class="publication" id="communication-17" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Boredom or Disgust: the Hypersensitivity Dilemma in Huysmans’ Against Nature</span><span class="pub-details"> », Philosophy Graduate Conference: Death, Decay, and Disgust, DePaul University, Chicago, 26 janvier 2019.</span></p></article></div></section>
+<section class="publication-year communication-year" aria-label="2018"><span class="year">2018</span><div class="year-publications"><article class="publication" id="communication-18" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Mystique de la subversion de la Nature chez Huysmans</span><span class="pub-details"> », Writing Nature Graduate Student Conference, Department of French and Francophone Studies, University of California, Los Angeles, 18 octobre 2018.</span></p></article><article class="publication" id="communication-19" aria-label="Communication"><p><span class="pub-details">« </span><span class="pub-title">Writing and Being Elusive Things: Poetical Approaches of Birds in Saint-John Perse and Francis Ponge</span><span class="pub-details"> », Literary Birds Conference, Durham University, 11 octobre 2018.</span><span class="document-link"><a href="assets/textes/writing-being-elusive-things-2018.pdf">Texte de la communication (PDF)</a></span></p></article></div></section>
+</div>
 ```

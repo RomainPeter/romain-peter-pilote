@@ -2,30 +2,36 @@
 
 https://romainpeter.github.io/romain-peter-pilote/
 
-Site Quarto minimal : exactement deux sections, Publications (l’index) et Blog / labo, sans séparateurs, flèches, cartes,
-images, filtres ni texte de présentation ajouté. Corps de texte : 13 px.
-La thèse est une notice du même listing que les articles et chapitres ; son
-lien ouvre le résumé HTML. Aucun PDF n’est publié.
+Site Quarto minimal : deux sections principales, Publications et Blog / labo.
+Publications est à la fois la page d’accueil et l’index ; elle contient deux onglets :
+Publications, puis Communications et autres écrits. Pas de séparateurs, flèches,
+cartes ni texte de présentation ajouté. Corps de texte : 13 px.
+
+La thèse figure au même niveau que les autres notices, en tête des travaux datés.
+Son lien ouvre le résumé HTML. Aucun PDF de la thèse ni numéro complet de revue
+n’est hébergé. Les textes de communication joints sont proposés en PDF dans le
+second onglet ; les fichiers issus des éditeurs restent liés à leurs pages officielles.
 
 ## Modifier
 
-- `data/publications.json` : notices et liens, dont la thèse.
-- `index.qmd` : unique page Publications, également index et page d’accueil du site.
+- `data/publications.json` : notices, statuts et documents associés.
+- `data/communications.json` : communications et documents associés.
+- `index.qmd` : page d’accueil et onglets Publications / Communications et autres écrits.
 - `carnet.qmd` : section Blog / labo.
 - `these.qmd` : résumé original de la thèse.
+- `assets/textes/` : textes PDF sélectionnés et couverture du volume Jean Héring.
 - `assets/theme.scss` : présentation typographique.
 - `assets/header.html` : nom et deux liens de navigation.
 
-Les notices sont générées par `scripts/build_catalogue.py` avant chaque rendu.
-Les anciennes pages de présentation et communications restent dans les sources
-mais ne sont plus construites ni affichées dans la navigation.
+Les notices et les onglets sont générés par `scripts/build_catalogue.py` avant
+chaque rendu.
 
 ## Ligne éditoriale
 
 Reprendre les textes de Romain Peter mot pour mot. Ne pas ajouter de slogans,
 synthèses conceptuelles ni prose de présentation. Les ajouts nécessaires se
-limitent aux libellés de navigation et aux informations factuelles.
-Conserver la thèse au même niveau visuel que les autres publications.
+limitent aux libellés de navigation, aux liens documentaires et aux informations
+factuelles. Conserver la thèse au même niveau visuel que les autres publications.
 
 ## Construire et publier
 
@@ -37,9 +43,8 @@ Pour un premier billet, copier `templates/billet.qmd.txt` dans `carnet/`, rempla
 le texte, puis ajouter son lien dans `carnet.qmd`. Les formules mathématiques
 et les notes sont prises en charge par Quarto.
 
-Les notices viennent du document de présentation fourni. Les statuts des travaux
-en cours sont ceux de ce document ; aucune vérification bibliographique externe
-n’est supposée. Les textes restent la propriété de leurs auteurs.
+Les notices viennent des documents fournis. Les textes restent la propriété de
+leurs auteurs ; les PDF d’éditeurs ne sont pas copiés dans le dépôt.
 
 Publications et l’accueil sont une seule page : `index.qmd`. Ne pas créer de
 page `publications.qmd`, de vue intermédiaire ou de page d’accueil distincte.
