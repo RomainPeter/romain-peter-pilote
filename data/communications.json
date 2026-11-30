@@ -65,7 +65,13 @@
     "title": "Les imaginaires : émergence historique et problèmes philosophiques. Vaihinger, Husserl, Cavaillès",
     "venue": "groupe IREM Strasbourg « Histoire des mathématiques », 16 juin 2022.",
     "citation": "Peter, Romain, « Les imaginaires : émergence historique et problèmes philosophiques. Vaihinger, Husserl, Cavaillès », groupe IREM Strasbourg « Histoire des mathématiques », 16 juin 2022.",
-    "year": 2022
+    "year": 2022,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/les-imaginaires-vaihinger-husserl-cavailles-2022.pdf"
+      }
+    ]
   },
   {
     "id": "communication-09",
@@ -147,7 +153,17 @@
     "title": "Mystique de la subversion de la Nature chez Huysmans",
     "venue": "Writing Nature Graduate Student Conference, Department of French and Francophone Studies, University of California, Los Angeles, 18 octobre 2018.",
     "citation": "Peter, Romain, « Mystique de la subversion de la Nature chez Huysmans », Writing Nature Graduate Student Conference, Department of French and Francophone Studies, University of California, Los Angeles, 18 octobre 2018.",
-    "year": 2018
+    "year": 2018,
+    "documents": [
+      {
+        "label": "Texte de la communication (PDF)",
+        "url": "assets/textes/mystique-subversion-nature-communication-2018.pdf"
+      },
+      {
+        "label": "Programme du colloque (PDF)",
+        "url": "assets/textes/affiche-writing-nature-2018.pdf"
+      }
+    ]
   },
   {
     "id": "communication-19",
@@ -159,6 +175,18 @@
       {
         "label": "Texte de la communication (PDF)",
         "url": "assets/textes/writing-being-elusive-things-2018.pdf"
+      }
+    ]
+  },
+  {
+    "id": "other-writing-01",
+    "kind": "Autre écrit",
+    "title": "Pascal - Céline",
+    "citation": "« Pascal - Céline »",
+    "documents": [
+      {
+        "label": "Texte (PDF)",
+        "url": "assets/textes/pascal-celine.pdf"
       }
     ]
   }

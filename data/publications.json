@@ -88,6 +88,12 @@
     "doi": null,
     "italics": [
       "Revue philosophique de Louvain"
+    ],
+    "documents": [
+      {
+        "label": "Prépublication (PDF)",
+        "url": "assets/textes/phenomenologie-idealites-pradelle-preprint.pdf"
+      }
     ]
   },
   {
@@ -123,6 +129,12 @@
     "italics": [
       "Against Nature",
       "Poetics and Hermeneutics of Pain and Pleasure"
+    ],
+    "documents": [
+      {
+        "label": "Couverture du volume (PDF)",
+        "url": "assets/textes/pain-pleasure-libertine-paradox-cover.pdf"
+      }
     ]
   },
   {
@@ -152,6 +164,12 @@
     "doi": null,
     "italics": [
       "Revue Chameaux"
+    ],
+    "documents": [
+      {
+        "label": "Texte (PDF)",
+        "url": "assets/textes/satanisme-mystique-huysmans.pdf"
+      }
     ]
   },
   {

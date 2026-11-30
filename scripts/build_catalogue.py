@@ -80,7 +80,7 @@ for item in communications:
 communication_rows = []
 for year, group_items in communication_groups.items():
     entries = ''.join(render_item(item) for item in group_items)
-    year_label = escape(str(year)) if year else ''
+    year_label = escape(str(year)) if year else ('Autres écrits' if any(item.get('kind') == 'Autre écrit' for item in group_items) else '')
     communication_rows.append('<section class="publication-year communication-year" aria-label="' + year_label + '"><span class="year">' + year_label + '</span><div class="year-publications">' + entries + '</div></section>')
 (ROOT / '_communications.qmd').write_text('```{=html}\n<div class="publication-list communication-list">\n' + '\n'.join(communication_rows) + '\n</div>\n```\n')
 
