@@ -1,6 +1,6 @@
 # Romain Peter — Publications et blog / labo
 
-https://romainpeter.github.io/romain-peter-pilote/
+https://romainpeter.github.io/
 
 Site Quarto minimal : deux sections principales, Publications et Blog / labo.
 Publications est à la fois la page d’accueil et l’index ; elle contient deux onglets :

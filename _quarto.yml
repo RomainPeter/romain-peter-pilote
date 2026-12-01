@@ -16,7 +16,7 @@ project:
 lang: fr
 website:
   title: Romain Peter
-  site-url: https://romainpeter.github.io/romain-peter-pilote/
+  site-url: https://romainpeter.github.io/
   description: 'Romain Peter — Publications et blog / labo.'
   navbar: false
   search: false
