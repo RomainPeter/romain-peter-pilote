@@ -23,12 +23,34 @@ def bib_escape(value):
 
 
 def bibtex(item):
-    fields = {'author': 'Peter, Romain', 'title': item['title'], 'note': item['citation']}
+    kind = item.get('kind')
+    if kind in {'Article', 'Étude critique', 'Compte rendu', 'Billet de recherche'} and item.get('journal_title'):
+        entry_type = 'article'
+    elif item.get('booktitle'):
+        entry_type = 'incollection'
+    else:
+        entry_type = 'misc'
+    fields = {'author': 'Peter, Romain', 'title': item['title']}
     if item.get('year'):
         fields['year'] = str(item['year'])
     if item.get('doi'):
         fields['doi'] = item['doi']
-    return '@misc{peter-' + item['id'] + ',\n' + ',\n'.join(
+    if item.get('journal_title'):
+        fields['journal'] = item['journal_title']
+    if item.get('volume'):
+        fields['volume'] = item['volume']
+    if item.get('issue'):
+        fields['number'] = item['issue']
+    if item.get('pages'):
+        fields['pages'] = item['pages'].replace('-', '--')
+    if item.get('booktitle'):
+        fields['booktitle'] = item['booktitle']
+    if item.get('publisher'):
+        fields['publisher'] = item['publisher']
+    if item.get('location'):
+        fields['address'] = item['location']
+    fields['note'] = item['citation']
+    return '@' + entry_type + '{peter-' + item['id'] + ',\n' + ',\n'.join(
         '  ' + key + ' = {' + bib_escape(value) + '}' for key, value in fields.items()
     ) + '\n}'
 
@@ -74,7 +96,12 @@ def make_page(item, related):
     author = {
         '@type': 'Person',
         'name': 'Romain Peter',
-        'url': 'https://romainpeter.github.io/'
+        'url': 'https://romainpeter.github.io/',
+        'sameAs': [
+            'https://orcid.org/0009-0000-6576-4835',
+            'https://cv.hal.science/romain-peter',
+            'https://philpeople.org/profiles/romain-peter',
+        ],
     }
     record_type = 'ScholarlyArticle' if item.get('kind') in {
         'Article', 'Étude critique', 'Compte rendu', 'Billet de recherche'
@@ -86,8 +113,8 @@ def make_page(item, related):
         'author': author,
         'url': canonical,
     }
-    if item.get('year'):
-        schema['datePublished'] = str(item['year'])
+    if item.get('publication_date') or item.get('year'):
+        schema['datePublished'] = item.get('publication_date') or str(item['year'])
     if item.get('doi'):
         schema['identifier'] = {
             '@type': 'PropertyValue', 'propertyID': 'DOI', 'value': item['doi']
@@ -99,12 +126,30 @@ def make_page(item, related):
         '<meta name="citation_author" content="Romain Peter">',
     ]
     if item.get('year'):
-        citation_meta.append('<meta name="citation_publication_date" content="' + str(item['year']) + '">')
+        publication_date = item.get('publication_date') or str(item['year'])
+        citation_meta.append('<meta name="citation_publication_date" content="' + escape(publication_date, quote=True) + '">')
+    elif item.get('publication_date'):
+        citation_meta.append('<meta name="citation_publication_date" content="' + escape(item['publication_date'], quote=True) + '">')
     if item.get('doi'):
         citation_meta.append('<meta name="citation_doi" content="' + escape(item['doi'], quote=True) + '">')
+    if item.get('journal_title'):
+        citation_meta.append('<meta name="citation_journal_title" content="' + escape(item['journal_title'], quote=True) + '">')
+    if item.get('volume'):
+        citation_meta.append('<meta name="citation_volume" content="' + escape(item['volume'], quote=True) + '">')
+    if item.get('issue'):
+        citation_meta.append('<meta name="citation_issue" content="' + escape(item['issue'], quote=True) + '">')
+    if item.get('pages'):
+        page_match = re.fullmatch(r'\s*(\d+)\s*[-–—]\s*(\d+)\s*', item['pages'])
+        if page_match:
+            citation_meta.append('<meta name="citation_firstpage" content="' + page_match.group(1) + '">')
+            citation_meta.append('<meta name="citation_lastpage" content="' + page_match.group(2) + '">')
+    if item.get('publisher'):
+        citation_meta.append('<meta name="citation_publisher" content="' + escape(item['publisher'], quote=True) + '">')
+    if item.get('booktitle'):
+        citation_meta.append('<meta name="citation_inbook_title" content="' + escape(item['booktitle'], quote=True) + '">')
     for doc in item.get('documents', []):
         url = doc.get('url', '')
-        if url.lower().split('?', 1)[0].endswith('.pdf'):
+        if doc.get('full_text') is True and url.lower().split('?', 1)[0].endswith('.pdf'):
             absolute_url = url if url.startswith(('https://', 'http://')) else 'https://romainpeter.github.io/' + url.lstrip('/')
             citation_meta.append('<meta name="citation_pdf_url" content="' + escape(absolute_url, quote=True) + '">')
             break
@@ -140,7 +185,7 @@ def make_page(item, related):
         ':::',
         '',
         '::: {.profile-links}',
-        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL](https://hal.science/search/index/?q=%2A&authIdPerson_i=1582025) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)',
+        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL](https://cv.hal.science/romain-peter) [PhilPapers](https://philpeople.org/profiles/romain-peter)',
         ':::',
         ':::',
         '::::',
