@@ -26,7 +26,7 @@ Thèse soutenue le 26 novembre 2026 à l’Université de Strasbourg, sous la di
 ::: {.organization-list}
 2022–2024 — Co-organisation du séminaire conjoint CRePhAC / Archives Henri-Poincaré, *Histoire et philosophie des mathématiques, logique et épistémologie*.<br>
 2022–2023 — Création et coordination du groupe *Philosophie et mathématiques* de l’IREM de Strasbourg.<br>
-Mars 2023 — Co-organisation, avec Alain Connes et Patrick Gauthier-Lafaye, de la rencontre *Les topos de Grothendieck : une approche nouvelle de l’inconscient ?* à l’Université de Strasbourg.
+Mars 2023 — Co-organisation avec Hervé Gisie de la rencontre *Les topos de Grothendieck : une approche nouvelle de l’inconscient ?*, organisée pour accueillir Alain Connes, à l’Université de Strasbourg.
 :::
 
 ::: {.panel-tabset}
