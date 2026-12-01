@@ -11,23 +11,33 @@
     "doi": "10.4000/16kmb",
     "italics": [
       "European Journal of Pragmatism and American Philosophy"
+    ],
+    "documents": [
+      {
+        "label": "DOI: 10.4000/16kmb",
+        "url": "https://doi.org/10.4000/16kmb"
+      }
     ]
   },
   {
     "id": "publication-02",
     "title": "Albert Lautman philosophe. Des mathématiques à la Résistance",
-    "venue": "compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.",
+    "venue": "compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-176 DOI : 10.3917/rhs.791.0174.",
     "year": 2026,
     "theme": "maths",
     "kind": "Compte rendu",
     "status": "paru",
-    "citation": "Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-181.",
+    "citation": "Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-176 DOI : 10.3917/rhs.791.0174.",
     "doi": "10.3917/rhs.791.0174",
     "italics": [
       "Albert Lautman philosophe. Des mathématiques à la Résistance",
       "Revue d’histoire des sciences"
     ],
     "documents": [
+      {
+        "label": "DOI: 10.3917/rhs.791.0174",
+        "url": "https://doi.org/10.3917/rhs.791.0174"
+      },
       {
         "label": "Lire sur Cairn",
         "url": "https://shs.cairn.info/revue-d-histoire-des-sciences-2026-1-page-174?lang=fr"
@@ -49,6 +59,10 @@
     ],
     "documents": [
       {
+        "label": "DOI: 10.3917/cite.102.0013",
+        "url": "https://doi.org/10.3917/cite.102.0013"
+      },
+      {
         "label": "Lire sur Cairn",
         "url": "https://shs.cairn.info/revue-cites-2025-2-page-13?lang=fr"
       }
@@ -69,6 +83,10 @@
     ],
     "documents": [
       {
+        "label": "DOI: 10.4000/13cnh",
+        "url": "https://doi.org/10.4000/13cnh"
+      },
+      {
         "label": "PDF éditeur",
         "url": "https://shs.cairn.info/revue-philosophia-scientiae-2025-1-page-77?lang=fr"
       }
@@ -77,17 +95,21 @@
   {
     "id": "publication-05",
     "title": "Cavaillès et la “logique de la résistance”",
-    "venue": "Cahiers philosophiques de Strasbourg, no 56, 2024.",
+    "venue": "Cahiers philosophiques de Strasbourg, no 56, 2024 DOI : 10.4000/12tqx.",
     "year": 2024,
     "theme": "maths",
     "kind": "Article",
     "status": "paru",
-    "citation": "Peter, Romain, « Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024.",
+    "citation": "Peter, Romain, « Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024 DOI : 10.4000/12tqx.",
     "doi": "10.4000/12tqx",
     "italics": [
       "Cahiers philosophiques de Strasbourg"
     ],
     "documents": [
+      {
+        "label": "DOI: 10.4000/12tqx",
+        "url": "https://doi.org/10.4000/12tqx"
+      },
       {
         "label": "Texte (PDF, CC BY-NC-SA 4.0)",
         "url": "assets/textes/cavailles-logique-resistance-2024.pdf"
@@ -101,37 +123,24 @@
   {
     "id": "publication-06",
     "title": "Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle",
-    "venue": "[étude critique], Revue philosophique de Louvain, 120/2, 2024.",
+    "venue": "[étude critique], Revue philosophique de Louvain, 120/2, 2024 DOI : 10.2143/RPL.120.2.3292944.",
     "year": 2024,
     "theme": "phenomenologie",
     "kind": "Étude critique",
     "status": "paru",
-    "citation": "Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024.",
+    "citation": "Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024 DOI : 10.2143/RPL.120.2.3292944.",
     "doi": "10.2143/RPL.120.2.3292944",
     "italics": [
       "Revue philosophique de Louvain"
     ],
     "documents": [
       {
+        "label": "DOI: 10.2143/RPL.120.2.3292944",
+        "url": "https://doi.org/10.2143/RPL.120.2.3292944"
+      },
+      {
         "label": "Prépublication (PDF)",
         "url": "assets/textes/phenomenologie-idealites-pradelle-preprint.pdf"
-      }
-    ]
-  },
-  {
-    "id": "publication-17",
-    "title": "Xeno-architecture: A Manifesto for Engineering Beyond Paradigms and Biomimesis",
-    "venue": "Prépublication, HAL (hal-05253478) / Zenodo, 2025. DOI : 10.5281/zenodo.17116890.",
-    "year": 2025,
-    "theme": "maths",
-    "kind": "Prépublication",
-    "status": "paru",
-    "citation": "Peter, Romain, “Xeno-architecture: A Manifesto for Engineering Beyond Paradigms and Biomimesis”, prépublication, 2025. DOI : 10.5281/zenodo.17116890.",
-    "doi": "10.5281/zenodo.17116890",
-    "documents": [
-      {
-        "label": "HAL",
-        "url": "https://hal.science/hal-05253478/"
       }
     ]
   },
@@ -179,16 +188,22 @@
   {
     "id": "publication-09",
     "title": "Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature",
-    "venue": "dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020.",
+    "venue": "dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020 DOI : 10.4324/9781003047889-12.",
     "year": 2020,
     "theme": "litterature",
     "kind": "Chapitre",
     "status": "paru",
-    "citation": "Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020.",
+    "citation": "Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020 DOI : 10.4324/9781003047889-12.",
     "doi": "10.4324/9781003047889-12",
     "italics": [
       "Against Nature",
       "(In)digestion in Literature and Film. A Transcultural Approach"
+    ],
+    "documents": [
+      {
+        "label": "DOI: 10.4324/9781003047889-12",
+        "url": "https://doi.org/10.4324/9781003047889-12"
+      }
     ]
   },
   {
@@ -228,15 +243,21 @@
   {
     "id": "publication-12",
     "title": "Découverte de deux lettres inédites de Husserl à la BNU",
-    "venue": "Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022.",
+    "venue": "Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022 DOI : 10.58079/m49n.",
     "year": 2022,
     "theme": "phenomenologie",
     "kind": "Billet de recherche",
     "status": "paru",
-    "citation": "Peter, Romain, « Découverte de deux lettres inédites de Husserl à la BNU », Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022.",
+    "citation": "Peter, Romain, « Découverte de deux lettres inédites de Husserl à la BNU », Lieu de recherche, carnet de recherche de la Bibliothèque nationale et universitaire de Strasbourg, 17 mars 2022 DOI : 10.58079/m49n.",
     "doi": "10.58079/m49n",
     "italics": [
       "Lieu de recherche"
+    ],
+    "documents": [
+      {
+        "label": "DOI: 10.58079/m49n",
+        "url": "https://doi.org/10.58079/m49n"
+      }
     ]
   },
   {

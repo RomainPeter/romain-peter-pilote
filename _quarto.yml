@@ -3,11 +3,11 @@ project:
   output-dir: _site
   render:
     - index.qmd
-    - carnet.qmd
     - these.qmd
+    - archives.qmd
+    - en.qmd
     - jungle-de-janiszewski.qmd
     - 404.qmd
-    - 'carnet/**/*.qmd'
   pre-render: python3 scripts/build_catalogue.py
   resources:
     - assets/publications.bib
@@ -17,7 +17,14 @@ lang: fr
 website:
   title: Romain Peter
   site-url: https://romainpeter.github.io/
-  description: 'Romain Peter — Publications et blog / labo.'
+  description: 'Romain Peter — Docteur en philosophie (philosophie des mathématiques, histoire des sciences, phénoménologie). Publications, prépublications et archives.'
+  image: assets/profile/romain-peter-640x640.jpg
+  image-alt: Portrait de Romain Peter
+  open-graph:
+    site-name: Romain Peter
+    locale: fr_FR
+  twitter-card:
+    card-style: summary
   navbar: false
   search: false
   back-to-top-navigation: false
@@ -31,4 +38,6 @@ format:
     link-external-icon: false
     link-external-newwindow: false
     include-before-body: assets/header.html
+    include-in-header: assets/seo-head.html
+    canonical-url: true
     html-math-method: katex

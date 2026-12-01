@@ -5,7 +5,14 @@ description: "Les médiations de la rationalité. Objectivation, historicité et
 toc: false
 ---
 
-Thèse soutenue le **26 novembre 2026 à l’Université de Strasbourg**, sous la direction d’Édouard Mehl. Travail préparé au Centre de recherches en philosophie allemande et contemporaine (CRePhAC, UR 2326).
+**Soutenance** : 26 novembre 2026<br>
+**Établissement** : Université de Strasbourg<br>
+**Direction** : Édouard Mehl<br>
+**Jury** : Hourya Bénis-Sinaceur, David Rabouin, Dominique Pradelle, Jean-Philippe Narboux.
+
+Manuscrit en préparation pour publication. [English summary](en.html#phd-dissertation)
+
+Travail préparé au Centre de recherches en philosophie allemande et contemporaine (CRePhAC, UR 2326).
 
 
 ## Résumé

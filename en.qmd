@@ -1,0 +1,38 @@
+---
+title: "Romain Peter — Academic Profile"
+description: "Academic profile of Romain Peter, in philosophy of mathematics and history of science."
+lang: en
+toc: false
+format:
+  html:
+    include-before-body: assets/header-en.html
+---
+
+## Profile & Research Program
+
+I work in philosophy of mathematics and the history of science, with a focus on regimes of rationality, the material and diagrammatic mediations of mathematical objectivity, and the history of phenomenology and mathematics.
+
+## PhD Dissertation {#phd-dissertation}
+
+**Mediations of Rationality: Objectivation, Historicity, and Closure in French Philosophy of Mathematics** (*Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française*). PhD dissertation, University of Strasbourg, defended on 26 November 2026; supervisor: Édouard Mehl. Jury: Hourya Bénis-Sinaceur, David Rabouin, Dominique Pradelle, Jean-Philippe Narboux.
+
+The dissertation asks how mathematical objectivity can be reconciled with the historical institution of mathematical contents.<br>Writing, figuration, archiving, and structuring are treated as constitutive mediations through which mathematical truths become available.<br>A “regime of rationality” names a configuration of mediations that makes certain operations visible, legible, comparable, and subject to norms.<br>The study examines the spatial regime, which makes results co-present and inspectable by stabilizing operational trajectories in figures and structures, while transforming their legibility.<br>Through Cavaillès, Lautman, and Vuillemin, it develops a conception of universality as a revisable construction of comparability among heterogeneous practices.
+
+**Editorial status**: manuscript in preparation for publication.
+
+## Selected Publications
+
+- “The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery,” *European Journal of Pragmatism and American Philosophy*, 18/1, 2026. [DOI](https://doi.org/10.4000/16kmb)
+- Review of *Albert Lautman philosophe. Des mathématiques à la Résistance*, *Revue d’histoire des sciences*, 79/1, 2026, pp. 174–176. [DOI](https://doi.org/10.3917/rhs.791.0174)
+- “Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti,” *Philosophia Scientiæ*, 29/1, 2025, pp. 77–94. [DOI](https://doi.org/10.4000/13cnh)
+- “Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle,” critical study, *Revue philosophique de Louvain*, 120/2, 2024, pp. 281–292. [DOI](https://doi.org/10.2143/RPL.120.2.3292944)
+- “Dietary Perversions and Subversion of Nature in Huysmans’s *Against Nature*,” in *(In)digestion in Literature and Film*, Routledge, 2020. [DOI](https://doi.org/10.4324/9781003047889-12)
+- “Les Strasbourgeois et la critique de l’idéalisme transcendantal,” in Inga Römer and Édouard Mehl (eds.), *Le tournant phénoménologique de la philosophie française*, Presses universitaires de France, forthcoming.
+
+## Archival Holdings & Ongoing Projects
+
+The Bibliothèque nationale et universitaire de Strasbourg holds two unpublished letters from Edmund Husserl to Gabrielle Peiffer. Separately, I have constituted and privately hold an unpublished archival dossier on Gabrielle Peiffer, including letters and poems, out-of-print journal issues, and her last letters to her close friend, the poet Sylvie Reff. The dossier is undergoing patrimonialization; a host institution has not yet been identified. I am also preparing an article on regimes of rationality and theorematic discovery.
+
+## Contact & Identifiers
+
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) · [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) · [PhilPapers](https://philpeople.org/profiles/romain-peter).

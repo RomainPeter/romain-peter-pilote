@@ -1,15 +1,30 @@
 ---
 title: "Publications"
-description: "Publications, communications et autres écrits — Romain Peter."
+pagetitle: "Philosophie des mathématiques"
+open-graph:
+  title: "Romain Peter — Philosophie des mathématiques"
+twitter-card:
+  title: "Romain Peter — Philosophie des mathématiques"
+description: "Publications, prépublications et communications — Romain Peter."
 body-classes: no-title-block
 toc: false
 ---
+
+::: {.intro-block}
+Mes recherches portent sur les régimes de rationalité et les médiations matérielles et diagrammatiques de l’objectivité mathématique, à l’intersection de la philosophie des mathématiques, de la phénoménologie et de l’histoire des sciences.
+
+Thèse soutenue le 26 novembre 2026 à l’Université de Strasbourg, sous la direction d’Édouard Mehl. [Thèse](these.html) · [Archives](archives.html)
+:::
 
 ::: {.panel-tabset}
 
 ## Publications
 
 {{< include _catalogue.qmd >}}
+
+## Prépublications (Preprints)
+
+{{< include _preprints.qmd >}}
 
 ## Communications et autres écrits
 
