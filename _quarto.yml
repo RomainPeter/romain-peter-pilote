@@ -13,6 +13,9 @@ project:
   resources:
     - assets/publications.bib
     - assets/textes/**
+    - assets/favicon*.png
+    - assets/favicon.svg
+    - site.webmanifest
 
 lang: fr
 website:
@@ -21,6 +24,7 @@ website:
   description: 'Romain Peter — Docteur en philosophie (philosophie des mathématiques, histoire des sciences, phénoménologie). Publications et archives.'
   image: assets/profile/romain-peter-640x640.jpg
   image-alt: Portrait de Romain Peter
+  favicon: assets/favicon.svg
   open-graph:
     site-name: Romain Peter
     locale: fr_FR
