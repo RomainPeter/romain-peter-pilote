@@ -3,4 +3,4 @@ title: "Page introuvable"
 toc: false
 ---
 
-[Publications](index.qmd) · [Blog / labo](carnet.qmd)
+[Publications](index.html) · [Thèse](these.html) · [Archives](archives.html) · [English](en.html)
