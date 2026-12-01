@@ -140,7 +140,7 @@ def make_page(item, related):
         ':::',
         '',
         '::: {.profile-links}',
-        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)',
+        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL](https://hal.science/search/index/?q=%2A&authIdPerson_i=1582025) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)',
         ':::',
         ':::',
         '::::',
