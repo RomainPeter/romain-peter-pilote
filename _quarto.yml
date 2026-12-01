@@ -18,7 +18,7 @@ lang: fr
 website:
   title: Romain Peter
   site-url: https://romainpeter.github.io/
-  description: 'Romain Peter — Docteur en philosophie (philosophie des mathématiques, histoire des sciences, phénoménologie). Publications, prépublications et archives.'
+  description: 'Romain Peter — Docteur en philosophie (philosophie des mathématiques, histoire des sciences, phénoménologie). Publications et archives.'
   image: assets/profile/romain-peter-640x640.jpg
   image-alt: Portrait de Romain Peter
   open-graph:
