@@ -11,7 +11,7 @@ format:
 
 ## Profile & Research Program
 
-I work in philosophy of mathematics and the history of science, with a focus on regimes of rationality, the material and diagrammatic mediations of mathematical objectivity, and the history of phenomenology and mathematics.
+I work in philosophy of mathematics and the history of science, with a focus on regimes of rationality, the material and diagrammatic mediations of mathematical objectivity, and the history of phenomenology and mathematics. I am an associate researcher at [CRePhAC (UR 2326)](https://philo.unistra.fr/recherche/centre-de-recherches-en-philosophie-allemande-et-contemporaine-crephac-ur-2326/), University of Strasbourg.
 
 ## PhD Dissertation {#phd-dissertation}
 
