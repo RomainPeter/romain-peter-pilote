@@ -17,7 +17,10 @@
         "label": "DOI: 10.4000/16kmb",
         "url": "https://doi.org/10.4000/16kmb"
       }
-    ]
+    ],
+    "journal_title": "European Journal of Pragmatism and American Philosophy",
+    "volume": "18",
+    "issue": "1"
   },
   {
     "id": "publication-02",
@@ -42,7 +45,11 @@
         "label": "Lire sur Cairn",
         "url": "https://shs.cairn.info/revue-d-histoire-des-sciences-2026-1-page-174?lang=fr"
       }
-    ]
+    ],
+    "journal_title": "Revue d’histoire des sciences",
+    "volume": "79",
+    "issue": "1",
+    "pages": "174-176"
   },
   {
     "id": "publication-03",
@@ -66,7 +73,11 @@
         "label": "Lire sur Cairn",
         "url": "https://shs.cairn.info/revue-cites-2025-2-page-13?lang=fr"
       }
-    ]
+    ],
+    "journal_title": "Cités",
+    "issue": "102",
+    "pages": "13-20",
+    "publication_date": "2025-02"
   },
   {
     "id": "publication-04",
@@ -90,7 +101,11 @@
         "label": "PDF éditeur",
         "url": "https://shs.cairn.info/revue-philosophia-scientiae-2025-1-page-77?lang=fr"
       }
-    ]
+    ],
+    "journal_title": "Philosophia Scientiæ",
+    "volume": "29",
+    "issue": "1",
+    "pages": "77-94"
   },
   {
     "id": "publication-05",
@@ -112,13 +127,17 @@
       },
       {
         "label": "Texte (PDF, CC BY-NC-SA 4.0)",
-        "url": "assets/textes/cavailles-logique-resistance-2024.pdf"
+        "url": "assets/textes/cavailles-logique-resistance-2024.pdf",
+        "full_text": true
       },
       {
         "label": "Licence CC BY-NC-SA 4.0",
         "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       }
-    ]
+    ],
+    "journal_title": "Cahiers philosophiques de Strasbourg",
+    "issue": "56",
+    "pages": "41-59"
   },
   {
     "id": "publication-06",
@@ -140,9 +159,14 @@
       },
       {
         "label": "Prépublication (PDF)",
-        "url": "assets/textes/phenomenologie-idealites-pradelle-preprint.pdf"
+        "url": "assets/textes/phenomenologie-idealites-pradelle-preprint.pdf",
+        "full_text": true
       }
-    ]
+    ],
+    "journal_title": "Revue philosophique de Louvain",
+    "volume": "120",
+    "issue": "2",
+    "pages": "281-292"
   },
   {
     "id": "publication-07",
@@ -162,7 +186,10 @@
         "label": "Couverture du volume (PDF)",
         "url": "assets/textes/jean-hering-volume-cover.pdf"
       }
-    ]
+    ],
+    "booktitle": "Jean Héring. Phénoménologie et philosophie religieuse",
+    "publisher": "Presses universitaires de Strasbourg",
+    "location": "Strasbourg"
   },
   {
     "id": "publication-08",
@@ -183,7 +210,10 @@
         "label": "Couverture du volume (PDF)",
         "url": "assets/textes/pain-pleasure-libertine-paradox-cover.pdf"
       }
-    ]
+    ],
+    "booktitle": "Poetics and Hermeneutics of Pain and Pleasure",
+    "publisher": "Cambridge Scholars Publishing",
+    "location": "Newcastle upon Tyne"
   },
   {
     "id": "publication-09",
@@ -204,7 +234,10 @@
         "label": "DOI: 10.4324/9781003047889-12",
         "url": "https://doi.org/10.4324/9781003047889-12"
       }
-    ]
+    ],
+    "booktitle": "(In)digestion in Literature and Film. A Transcultural Approach",
+    "publisher": "Routledge",
+    "location": "Londres"
   },
   {
     "id": "publication-10",
@@ -222,9 +255,12 @@
     "documents": [
       {
         "label": "Texte (PDF)",
-        "url": "assets/textes/satanisme-mystique-huysmans.pdf"
+        "url": "assets/textes/satanisme-mystique-huysmans.pdf",
+        "full_text": true
       }
-    ]
+    ],
+    "journal_title": "Revue Chameaux",
+    "issue": "11"
   },
   {
     "id": "publication-11",
@@ -258,7 +294,9 @@
         "label": "DOI: 10.58079/m49n",
         "url": "https://doi.org/10.58079/m49n"
       }
-    ]
+    ],
+    "journal_title": "Lieu de recherche",
+    "publication_date": "2022-03-17"
   },
   {
     "id": "publication-13",
@@ -279,7 +317,10 @@
         "label": "Couverture et sommaire du numéro (PDF)",
         "url": "assets/textes/souffle-de-perse-20-couverture-sommaire.pdf"
       }
-    ]
+    ],
+    "journal_title": "Souffle de Perse",
+    "issue": "20",
+    "publication_date": "2022-06"
   },
   {
     "id": "travail-01",
@@ -338,9 +379,13 @@
     "documents": [
       {
         "label": "Article (PDF)",
-        "url": "assets/textes/celine-diagnostiquer-crise-sociale-2019.pdf"
+        "url": "assets/textes/celine-diagnostiquer-crise-sociale-2019.pdf",
+        "full_text": true
       }
-    ]
+    ],
+    "journal_title": "Zone Critique",
+    "issue": "1",
+    "publication_date": "2019-10"
   },
   {
     "id": "publication-15",
@@ -358,7 +403,9 @@
         "label": "Couverture du volume (PDF)",
         "url": "assets/textes/celines-big-band-couverture.pdf"
       }
-    ]
+    ],
+    "booktitle": "Céline’s Big Band. D’un lecteur l’autre",
+    "publisher": "Éditions Pierre-Guillaume de Roux"
   },
   {
     "id": "publication-16",
@@ -374,9 +421,12 @@
     "documents": [
       {
         "label": "Article (PDF)",
-        "url": "assets/textes/empailler-animal-celine-2013.pdf"
+        "url": "assets/textes/empailler-animal-celine-2013.pdf",
+        "full_text": true
       }
-    ]
+    ],
+    "journal_title": "Bulletin célinien",
+    "publication_date": "2013-10"
   },
   {
     "id": "publication-18",
@@ -391,6 +441,10 @@
     "url": "jungle-de-janiszewski.html",
     "italics": [
       "La Merveille. Prix Louise Weiss de littérature"
-    ]
+    ],
+    "booktitle": "La Merveille. Prix Louise Weiss de littérature",
+    "publisher": "Presses universitaires de Strasbourg",
+    "location": "Strasbourg",
+    "pages": "65-72"
   }
 ]
