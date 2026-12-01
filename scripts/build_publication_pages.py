@@ -97,6 +97,20 @@ def make_page(item, related):
         '@type': 'Person',
         'name': 'Romain Peter',
         'url': 'https://romainpeter.github.io/',
+        'affiliation': {
+            '@type': 'Organization',
+            'name': 'Centre de recherches en philosophie allemande et contemporaine',
+            'alternateName': 'CRePhAC',
+            'url': 'https://philo.unistra.fr/recherche/centre-de-recherches-en-philosophie-allemande-et-contemporaine-crephac-ur-2326/',
+            'identifier': {
+                '@type': 'PropertyValue', 'propertyID': 'Unité de recherche', 'value': 'UR 2326'
+            },
+            'parentOrganization': {
+                '@type': 'CollegeOrUniversity',
+                'name': 'Université de Strasbourg',
+                'url': 'https://www.unistra.fr/'
+            }
+        },
         'sameAs': [
             'https://orcid.org/0009-0000-6576-4835',
             'https://cv.hal.science/romain-peter',
@@ -181,7 +195,7 @@ def make_page(item, related):
         ':::',
         '',
         '::: {.profile-credentials}',
-        'Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie',
+        'Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Chercheur associé au <a href="https://philo.unistra.fr/recherche/centre-de-recherches-en-philosophie-allemande-et-contemporaine-crephac-ur-2326/">CRePhAC (UR 2326)</a>, Université de Strasbourg<br>Professeur certifié de philosophie',
         ':::',
         '',
         '::: {.profile-links}',
