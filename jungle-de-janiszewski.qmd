@@ -3,6 +3,9 @@ title: "La jungle de Janiszewski"
 description: "Nouvelle publiée dans La Merveille, Presses universitaires de Strasbourg, 2022."
 author: "Romain Peter"
 toc: false
+format:
+  html:
+    include-before-body: assets/header.html
 ---
 
 Dans *La Merveille. Prix Louise Weiss de littérature*, préface de Jean-Michel Maulpoix, Strasbourg, Presses universitaires de Strasbourg, 2022, p. 65-72. [Notice de l’ouvrage aux Presses universitaires de Strasbourg](https://pus.unistra.fr/ouvrage/9791034401369/).

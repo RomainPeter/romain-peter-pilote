@@ -8,6 +8,9 @@ twitter-card:
 description: "Publications, prépublications et communications — Romain Peter."
 body-classes: no-title-block
 toc: false
+format:
+  html:
+    include-before-body: assets/header.html
 ---
 
 ::: {.intro-block}

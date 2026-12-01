@@ -1,0 +1,81 @@
+---
+title: "Le satanisme comme mystique chez Huysmans"
+description: "Peter, Romain, « Le satanisme comme mystique chez Huysmans », Revue Chameaux, no 11, 2019."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-10.html
+date: "2019"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Le satanisme comme mystique chez Huysmans », <em>Revue Chameaux</em>, no 11, 2019.</p>
+```
+
+## Liens documentaires
+
+- [Texte (PDF)](../assets/textes/satanisme-mystique-huysmans.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-10,
+  author = {Peter, Romain},
+  title = {Le satanisme comme mystique chez Huysmans},
+  note = {Peter, Romain, « Le satanisme comme mystique chez Huysmans », Revue Chameaux, no 11, 2019.},
+  year = {2019}
+}
+```
+
+## Travaux liés
+
+- [Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature](publication-08-pain-pleasure-and-the-libertine-paradox-in-huysmans-against-nature.html)
+- [Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature](publication-09-dietary-perversions-and-subversion-of-nature-in-huysmans-against-nature.html)
+- [Mystique de la subversion de la Nature chez Huysmans](publication-11-mystique-de-la-subversion-de-la-nature-chez-huysmans.html)
+- [Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse](publication-13-ecrire-definir-etre-une-chose-legere-approches-de-loiseau-chez-francis-ponge-et-saint-john-perse.html)
+- [La jungle de Janiszewski](publication-18-la-jungle-de-janiszewski.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Le satanisme comme mystique chez Huysmans",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-10-le-satanisme-comme-mystique-chez-huysmans.html",
+  "datePublished": "2019"
+}
+</script>
+```

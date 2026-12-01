@@ -1,0 +1,88 @@
+---
+title: "The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery"
+description: "Peter, Romain, « The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery », European Journal of Pragmatism and American Philosophy, 18/1, 2026. DOI : 10.4000/16kmb."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-01.html
+date: "2026"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery », <em>European Journal of Pragmatism and American Philosophy</em>, 18/1, 2026. DOI : 10.4000/16kmb.</p>
+```
+
+## Liens documentaires
+
+- [DOI: 10.4000/16kmb](https://doi.org/10.4000/16kmb)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-01,
+  author = {Peter, Romain},
+  title = {The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery},
+  note = {Peter, Romain, « The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery », European Journal of Pragmatism and American Philosophy, 18/1, 2026. DOI : 10.4000/16kmb.},
+  year = {2026},
+  doi = {10.4000/16kmb}
+}
+```
+
+## Travaux liés
+
+- [Albert Lautman philosophe. Des mathématiques à la Résistance](publication-02-albert-lautman-philosophe-des-mathematiques-a-la-resistance.html)
+- [Jean Cavaillès : la nécessité de l’action](publication-03-jean-cavailles-la-necessite-de-laction.html)
+- [Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti](publication-04-probleme-du-rapport-aux-textes-en-philosophie-des-mathematiques-husserl-cavailles-desanti.html)
+- [Cavaillès et la “logique de la résistance”](publication-05-cavailles-et-la-logique-de-la-resistance.html)
+- [De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique](travail-02-de-lidee-dialectique-a-la-forme-etape-souriau-et-le-probleme-de-linstauration-mathematique.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-01-the-engineering-of-nothingness-synthetic-reason-and-theorematic-discovery.html",
+  "datePublished": "2026",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.4000/16kmb"
+  },
+  "sameAs": "https://doi.org/10.4000/16kmb"
+}
+</script>
+```

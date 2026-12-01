@@ -7,7 +7,8 @@ project:
     - archives.qmd
     - en.qmd
     - jungle-de-janiszewski.qmd
-    - 404.qmd
+    - publications/*.qmd
+    - 404.html
   pre-render: python3 scripts/build_catalogue.py
   resources:
     - assets/publications.bib
@@ -37,7 +38,6 @@ format:
     smooth-scroll: false
     link-external-icon: false
     link-external-newwindow: false
-    include-before-body: assets/header.html
     include-in-header: assets/seo-head.html
     canonical-url: true
     html-math-method: katex

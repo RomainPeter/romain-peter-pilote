@@ -1,6 +1,0 @@
----
-title: "Page introuvable"
-toc: false
----
-
-[Publications](index.html) · [Thèse](these.html) · [Archives](archives.html) · [English](en.html)

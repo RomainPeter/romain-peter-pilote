@@ -1,0 +1,73 @@
+---
+title: "A-t-on empaillé l’animal Céline ?"
+description: "Peter, Romain, « A-t-on empaillé l’animal Céline ? », Bulletin célinien, octobre 2013."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-16.html
+date: "2013"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « A-t-on empaillé l’animal Céline ? », <em>Bulletin célinien</em>, octobre 2013.</p>
+```
+
+## Liens documentaires
+
+- [Article (PDF)](../assets/textes/empailler-animal-celine-2013.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-16,
+  author = {Peter, Romain},
+  title = {A-t-on empaillé l’animal Céline ?},
+  note = {Peter, Romain, « A-t-on empaillé l’animal Céline ? », Bulletin célinien, octobre 2013.},
+  year = {2013}
+}
+```
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "A-t-on empaillé l’animal Céline ?",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-16-a-t-on-empaille-lanimal-celine.html",
+  "datePublished": "2013"
+}
+</script>
+```

@@ -1,0 +1,90 @@
+---
+title: "Cavaillès et la “logique de la résistance”"
+description: "Peter, Romain, « Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024 DOI : 10.4000/12tqx."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-05.html
+date: "2024"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Cavaillès et la “logique de la résistance” », <em>Cahiers philosophiques de Strasbourg</em>, no 56, 2024 DOI : 10.4000/12tqx.</p>
+```
+
+## Liens documentaires
+
+- [DOI: 10.4000/12tqx](https://doi.org/10.4000/12tqx)
+- [Texte (PDF, CC BY-NC-SA 4.0)](../assets/textes/cavailles-logique-resistance-2024.pdf)
+- [Licence CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-05,
+  author = {Peter, Romain},
+  title = {Cavaillès et la “logique de la résistance”},
+  note = {Peter, Romain, « Cavaillès et la “logique de la résistance” », Cahiers philosophiques de Strasbourg, no 56, 2024 DOI : 10.4000/12tqx.},
+  year = {2024},
+  doi = {10.4000/12tqx}
+}
+```
+
+## Travaux liés
+
+- [The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery](publication-01-the-engineering-of-nothingness-synthetic-reason-and-theorematic-discovery.html)
+- [Albert Lautman philosophe. Des mathématiques à la Résistance](publication-02-albert-lautman-philosophe-des-mathematiques-a-la-resistance.html)
+- [Jean Cavaillès : la nécessité de l’action](publication-03-jean-cavailles-la-necessite-de-laction.html)
+- [Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti](publication-04-probleme-du-rapport-aux-textes-en-philosophie-des-mathematiques-husserl-cavailles-desanti.html)
+- [De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique](travail-02-de-lidee-dialectique-a-la-forme-etape-souriau-et-le-probleme-de-linstauration-mathematique.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Cavaillès et la “logique de la résistance”",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-05-cavailles-et-la-logique-de-la-resistance.html",
+  "datePublished": "2024",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.4000/12tqx"
+  },
+  "sameAs": "https://doi.org/10.4000/12tqx"
+}
+</script>
+```

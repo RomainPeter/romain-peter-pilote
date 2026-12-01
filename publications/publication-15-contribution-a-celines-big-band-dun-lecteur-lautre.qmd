@@ -1,0 +1,73 @@
+---
+title: "Contribution à « Céline’s Big Band. D’un lecteur l’autre »"
+description: "Peter, Romain, Contribution à « Céline’s Big Band. D’un lecteur l’autre », sous la direction d’Émeric Cian-Grangé, Éditions Pierre-Guillaume de Roux, 2015."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-15.html
+date: "2015"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, Contribution à « <em>Céline’s Big Band. D’un lecteur l’autre</em> », sous la direction d’Émeric Cian-Grangé, Éditions Pierre-Guillaume de Roux, 2015.</p>
+```
+
+## Liens documentaires
+
+- [Couverture du volume (PDF)](../assets/textes/celines-big-band-couverture.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-15,
+  author = {Peter, Romain},
+  title = {Contribution à « Céline’s Big Band. D’un lecteur l’autre »},
+  note = {Peter, Romain, Contribution à « Céline’s Big Band. D’un lecteur l’autre », sous la direction d’Émeric Cian-Grangé, Éditions Pierre-Guillaume de Roux, 2015.},
+  year = {2015}
+}
+```
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Contribution à « Céline’s Big Band. D’un lecteur l’autre »",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-15-contribution-a-celines-big-band-dun-lecteur-lautre.html",
+  "datePublished": "2015"
+}
+</script>
+```

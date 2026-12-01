@@ -2,10 +2,14 @@
 from html import escape
 from pathlib import Path
 import json
+import re
+import subprocess
+import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
 items = json.loads((ROOT / 'data/publications.json').read_text())
 communications = json.loads((ROOT / 'data/communications.json').read_text())
+publication_ids = {item['id'] for item in items}
 upcoming = [item for item in items if item.get('status') in ('a-paraitre', 'preparation')]
 dated = sorted(
     (item for item in items if item not in upcoming),
@@ -45,7 +49,14 @@ def render_item(item):
         raise ValueError(f"Titre absent de la notice : {item['id']}")
     title_end = title_start + len(title)
     before, title_text, after = citation[:title_start], citation[title_start:title_end], citation[title_end:]
-    url = item.get('url') or ('https://doi.org/' + item['doi'] if item.get('doi') else None)
+    if item.get('id') == 'these-2026':
+        url = item.get('url') or 'these.html'
+    elif item.get('id') in publication_ids:
+        normalized = unicodedata.normalize('NFKD', title).encode('ascii', 'ignore').decode('ascii').lower()
+        slug = re.sub(r'[^a-z0-9]+', '-', normalized).strip('-')
+        url = 'publications/' + escape(item['id'], quote=True) + '-' + slug + '.html'
+    else:
+        url = item.get('url') or ('https://doi.org/' + item['doi'] if item.get('doi') else None)
     rendered_title = render_piece(title_text, item)
     if url:
         rendered_title = '<a href="' + escape(url, quote=True) + '">' + rendered_title + '</a>'
@@ -97,4 +108,5 @@ for item in items:
         fields['doi'] = item['doi']
     records.append('@misc{peter-' + item['id'] + ',\n' + ',\n'.join('  ' + k + ' = {' + bib(v) + '}' for k, v in fields.items()) + '\n}')
 (ROOT / 'assets/publications.bib').write_text('\n\n'.join(records) + '\n')
+subprocess.run(['python3', str(ROOT / 'scripts/build_publication_pages.py')], check=True)
 print(f'{len(items)} notices de publication et {len(communications)} communications générées.')

@@ -17,6 +17,8 @@ body { margin: 0; font-size: 13px; -webkit-font-smoothing: antialiased; }
 .site-header { display: flex; align-items: baseline; gap: 30px; margin-top: 40px; margin-bottom: 38px; font-size: 13px; }
 .site-name { font-weight: 600; white-space: nowrap; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: 20px; }
+.site-header .site-nav { display: flex; flex-wrap: wrap; gap: 20px; }
+.site-nav p { margin: 0; }
 .site-header a { color: #252525; text-decoration: none; }
 #quarto-content { display: block; min-height: 0; padding: 0 0 50px; }
 main.content { margin: 0; padding: 0; width: 100%; max-width: none; }

@@ -1,0 +1,87 @@
+---
+title: "Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle"
+description: "Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024 DOI : 10.2143/RPL.120.2.3292944."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-06.html
+date: "2024"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], <em>Revue philosophique de Louvain</em>, 120/2, 2024 DOI : 10.2143/RPL.120.2.3292944.</p>
+```
+
+## Liens documentaires
+
+- [DOI: 10.2143/RPL.120.2.3292944](https://doi.org/10.2143/RPL.120.2.3292944)
+- [Prépublication (PDF)](../assets/textes/phenomenologie-idealites-pradelle-preprint.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-06,
+  author = {Peter, Romain},
+  title = {Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle},
+  note = {Peter, Romain, « Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle » [étude critique], Revue philosophique de Louvain, 120/2, 2024 DOI : 10.2143/RPL.120.2.3292944.},
+  year = {2024},
+  doi = {10.2143/RPL.120.2.3292944}
+}
+```
+
+## Travaux liés
+
+- [Theobald Süss, “La conscience transcendantale”](publication-07-theobald-suss-la-conscience-transcendantale.html)
+- [Découverte de deux lettres inédites de Husserl à la BNU](publication-12-decouverte-de-deux-lettres-inedites-de-husserl-a-la-bnu.html)
+- [Les Strasbourgeois et la critique de l’idéalisme transcendantal](travail-01-les-strasbourgeois-et-la-critique-de-lidealisme-transcendantal.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-06-phenomenologie-des-idealites-mathematiques-la-polyphilosophie-de-dominique-pradelle.html",
+  "datePublished": "2024",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.2143/RPL.120.2.3292944"
+  },
+  "sameAs": "https://doi.org/10.2143/RPL.120.2.3292944"
+}
+</script>
+```

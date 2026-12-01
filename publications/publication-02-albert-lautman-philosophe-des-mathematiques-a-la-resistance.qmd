@@ -1,0 +1,89 @@
+---
+title: "Albert Lautman philosophe. Des mathématiques à la Résistance"
+description: "Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-176 DOI : 10.3917/rhs.791.0174."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-02.html
+date: "2026"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), <em>Albert Lautman philosophe. Des mathématiques à la Résistance</em>, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, <em>Revue d’histoire des sciences</em>, 79/1, 2026, p. 174-176 DOI : 10.3917/rhs.791.0174.</p>
+```
+
+## Liens documentaires
+
+- [DOI: 10.3917/rhs.791.0174](https://doi.org/10.3917/rhs.791.0174)
+- [Lire sur Cairn](https://shs.cairn.info/revue-d-histoire-des-sciences-2026-1-page-174?lang=fr)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-02,
+  author = {Peter, Romain},
+  title = {Albert Lautman philosophe. Des mathématiques à la Résistance},
+  note = {Peter, Romain, compte rendu de Christophe Eckes, Frédéric Jaëck, Baptiste Mélès et Jean-Jacques Szczeciniarz (dir.), Albert Lautman philosophe. Des mathématiques à la Résistance, préface de Frédéric Worms, Paris, Éditions Rue d’Ulm, 2025, Revue d’histoire des sciences, 79/1, 2026, p. 174-176 DOI : 10.3917/rhs.791.0174.},
+  year = {2026},
+  doi = {10.3917/rhs.791.0174}
+}
+```
+
+## Travaux liés
+
+- [The Engineering of Nothingness. Synthetic Reason and Theorematic Discovery](publication-01-the-engineering-of-nothingness-synthetic-reason-and-theorematic-discovery.html)
+- [Jean Cavaillès : la nécessité de l’action](publication-03-jean-cavailles-la-necessite-de-laction.html)
+- [Problème du rapport aux textes en philosophie des mathématiques : Husserl, Cavaillès, Desanti](publication-04-probleme-du-rapport-aux-textes-en-philosophie-des-mathematiques-husserl-cavailles-desanti.html)
+- [Cavaillès et la “logique de la résistance”](publication-05-cavailles-et-la-logique-de-la-resistance.html)
+- [De l’Idée dialectique à la forme-étape. Souriau et le problème de l’instauration mathématique](travail-02-de-lidee-dialectique-a-la-forme-etape-souriau-et-le-probleme-de-linstauration-mathematique.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Albert Lautman philosophe. Des mathématiques à la Résistance",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-02-albert-lautman-philosophe-des-mathematiques-a-la-resistance.html",
+  "datePublished": "2026",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.3917/rhs.791.0174"
+  },
+  "sameAs": "https://doi.org/10.3917/rhs.791.0174"
+}
+</script>
+```

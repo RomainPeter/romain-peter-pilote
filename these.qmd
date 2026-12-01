@@ -3,6 +3,9 @@ title: "Les médiations de la rationalité"
 subtitle: "Objectivation, historicité et clôture dans la philosophie des mathématiques française"
 description: "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française."
 toc: false
+format:
+  html:
+    include-before-body: assets/header.html
 ---
 
 **Soutenance** : 26 novembre 2026<br>

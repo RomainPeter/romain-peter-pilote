@@ -1,0 +1,79 @@
+---
+title: "Theobald Süss, “La conscience transcendantale”"
+description: "Peter, Romain, « Theobald Süss, “La conscience transcendantale” », présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), Jean Héring. Phénoménologie et philosophie religieuse, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-07.html
+date: "2024"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Theobald Süss, “La conscience transcendantale” », présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), <em>Jean Héring. Phénoménologie et philosophie religieuse</em>, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024.</p>
+```
+
+## Liens documentaires
+
+- [Couverture du volume (PDF)](../assets/textes/jean-hering-volume-cover.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-07,
+  author = {Peter, Romain},
+  title = {Theobald Süss, “La conscience transcendantale”},
+  note = {Peter, Romain, « Theobald Süss, “La conscience transcendantale” », présentation et établissement du texte, dans Sylvain Camilleri et Claudia Serban (dir.), Jean Héring. Phénoménologie et philosophie religieuse, Strasbourg, Presses universitaires de Strasbourg, coll. « Argentina », 2024.},
+  year = {2024}
+}
+```
+
+## Travaux liés
+
+- [Phénoménologie des idéalités mathématiques. La polyphilosophie de Dominique Pradelle](publication-06-phenomenologie-des-idealites-mathematiques-la-polyphilosophie-de-dominique-pradelle.html)
+- [Découverte de deux lettres inédites de Husserl à la BNU](publication-12-decouverte-de-deux-lettres-inedites-de-husserl-a-la-bnu.html)
+- [Les Strasbourgeois et la critique de l’idéalisme transcendantal](travail-01-les-strasbourgeois-et-la-critique-de-lidealisme-transcendantal.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Theobald Süss, “La conscience transcendantale”",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-07-theobald-suss-la-conscience-transcendantale.html",
+  "datePublished": "2024"
+}
+</script>
+```

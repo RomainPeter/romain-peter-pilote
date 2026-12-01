@@ -1,0 +1,73 @@
+---
+title: "Louis-Ferdinand Céline : diagnostiquer la crise sociale"
+description: "Peter, Romain, « Louis-Ferdinand Céline : diagnostiquer la crise sociale », Zone Critique, no 1, octobre 2019."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-14.html
+date: "2019"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Louis-Ferdinand Céline : diagnostiquer la crise sociale », <em>Zone Critique</em>, no 1, octobre 2019.</p>
+```
+
+## Liens documentaires
+
+- [Article (PDF)](../assets/textes/celine-diagnostiquer-crise-sociale-2019.pdf)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-14,
+  author = {Peter, Romain},
+  title = {Louis-Ferdinand Céline : diagnostiquer la crise sociale},
+  note = {Peter, Romain, « Louis-Ferdinand Céline : diagnostiquer la crise sociale », Zone Critique, no 1, octobre 2019.},
+  year = {2019}
+}
+```
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Louis-Ferdinand Céline : diagnostiquer la crise sociale",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-14-louis-ferdinand-celine-diagnostiquer-la-crise-sociale.html",
+  "datePublished": "2019"
+}
+</script>
+```

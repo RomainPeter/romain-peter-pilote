@@ -1,0 +1,88 @@
+---
+title: "Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature"
+description: "Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020 DOI : 10.4324/9781003047889-12."
+lang: fr
+format:
+  html:
+    include-in-header: seo/publication-09.html
+date: "2020"
+toc: false
+body-classes: publication-record
+---
+
+:::: {.profile-band}
+![Portrait de Romain Peter](../assets/profile/romain-peter-640x640.jpg){.profile-photo}
+
+::: {.profile-copy}
+::: {.profile-name}
+Romain PETER
+:::
+
+::: {.profile-credentials}
+Docteur en philosophie · Philosophie des mathématiques, histoire des sciences, phénoménologie<br>Professeur certifié de philosophie
+:::
+
+::: {.profile-links}
+[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL 1710807](https://hal.science/search/index/?q=%2A&authIdHal_i=1710807&submitType_s=notice&sort=producedDate_tdate%2Bdesc) [PhilPapers](https://philpeople.org/profiles/romain-peter) [English](../en.html)
+:::
+:::
+::::
+
+::: {.site-header}
+::: {.site-nav role="navigation" aria-label="Sections"}
+[Publications](../index.html) [Thèse](../these.html) [Archives](../archives.html) [English](../en.html)
+:::
+:::
+
+## Référence bibliographique
+
+```{=html}
+<p class="full-citation">Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ <em>Against Nature</em> », dans <em>(In)digestion in Literature and Film. A Transcultural Approach</em>, Londres, Routledge, 2020 DOI : 10.4324/9781003047889-12.</p>
+```
+
+## Liens documentaires
+
+- [DOI: 10.4324/9781003047889-12](https://doi.org/10.4324/9781003047889-12)
+
+## Référence BibTeX
+
+```bibtex
+@misc{peter-publication-09,
+  author = {Peter, Romain},
+  title = {Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature},
+  note = {Peter, Romain, « Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature », dans (In)digestion in Literature and Film. A Transcultural Approach, Londres, Routledge, 2020 DOI : 10.4324/9781003047889-12.},
+  year = {2020},
+  doi = {10.4324/9781003047889-12}
+}
+```
+
+## Travaux liés
+
+- [Pain, Pleasure and the Libertine Paradox in Huysmans’ Against Nature](publication-08-pain-pleasure-and-the-libertine-paradox-in-huysmans-against-nature.html)
+- [Le satanisme comme mystique chez Huysmans](publication-10-le-satanisme-comme-mystique-chez-huysmans.html)
+- [Mystique de la subversion de la Nature chez Huysmans](publication-11-mystique-de-la-subversion-de-la-nature-chez-huysmans.html)
+- [Écrire, définir, être une chose légère : approches de l’oiseau chez Francis Ponge et Saint-John Perse](publication-13-ecrire-definir-etre-une-chose-legere-approches-de-loiseau-chez-francis-ponge-et-saint-john-perse.html)
+- [La jungle de Janiszewski](publication-18-la-jungle-de-janiszewski.html)
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Dietary Perversions and Subversion of Nature in Huysmans’ Against Nature",
+  "author": {
+    "@type": "Person",
+    "name": "Romain Peter",
+    "url": "https://romainpeter.github.io/"
+  },
+  "url": "https://romainpeter.github.io/publications/publication-09-dietary-perversions-and-subversion-of-nature-in-huysmans-against-nature.html",
+  "datePublished": "2020",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.4324/9781003047889-12"
+  },
+  "sameAs": "https://doi.org/10.4324/9781003047889-12"
+}
+</script>
+```

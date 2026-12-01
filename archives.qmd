@@ -2,6 +2,9 @@
 title: "Archives"
 description: "Dossier archivistique Gabrielle Peiffer constitué par Romain Peter."
 toc: false
+format:
+  html:
+    include-before-body: assets/header.html
 ---
 
 ## Fonds Gabrielle Peiffer
