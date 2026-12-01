@@ -13,6 +13,14 @@ format:
 
 I work in philosophy of mathematics and the history of science, with a focus on regimes of rationality, the material and diagrammatic mediations of mathematical objectivity, and the history of phenomenology and mathematics. I am an associate researcher at [CRePhAC (UR 2326)](https://philo.unistra.fr/recherche/centre-de-recherches-en-philosophie-allemande-et-contemporaine-crephac-ur-2326/), University of Strasbourg.
 
+## Scientific Organization
+
+::: {.organization-list}
+2022–2024 — Co-organized the joint CRePhAC / Archives Henri-Poincaré seminar, *History and Philosophy of Mathematics, Logic and Epistemology*.<br>
+2022–2023 — Founded and coordinated the IREM de Strasbourg group *Philosophie et mathématiques* (*Philosophy and Mathematics*).<br>
+March 2023 — Co-organized, with Alain Connes and Patrick Gauthier-Lafaye, the University of Strasbourg meeting *Les topos de Grothendieck : une approche nouvelle de l’inconscient ?* (*Grothendieck’s Topoi: A New Approach to the Unconscious?*).
+:::
+
 ## PhD Dissertation {#phd-dissertation}
 
 **Mediations of Rationality: Objectivation, Historicity, and Closure in French Philosophy of Mathematics** (*Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française*). PhD dissertation, University of Strasbourg, defended on 26 November 2026; supervisor: Édouard Mehl. Jury: Hourya Bénis-Sinaceur, David Rabouin, Dominique Pradelle, Jean-Philippe Narboux.
