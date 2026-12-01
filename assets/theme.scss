@@ -88,3 +88,6 @@ a:focus-visible { outline: 1px solid #555; outline-offset: 3px; }
 .preprint-badge { color: #ada8a6; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 2px; }
 .preprint-badge:hover { text-decoration-color: currentColor; }
 @media (max-width: 1200px) { .profile-band { width: min(780px, calc(100% - 48px)); } }
+
+/* Match the research organization block to the introduction. */
+.organization-list { color: #706b69; }
