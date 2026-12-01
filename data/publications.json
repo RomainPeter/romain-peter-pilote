@@ -356,5 +356,20 @@
         "url": "assets/textes/empailler-animal-celine-2013.pdf"
       }
     ]
+  },
+  {
+    "id": "publication-18",
+    "title": "La jungle de Janiszewski",
+    "venue": "dans La Merveille. Prix Louise Weiss de littérature, préface de Jean-Michel Maulpoix, Strasbourg, Presses universitaires de Strasbourg, 2022, p. 65-72. ISBN 979-10-344-0136-9.",
+    "year": 2022,
+    "theme": "litterature",
+    "kind": "Nouvelle",
+    "status": "paru",
+    "citation": "Peter, Romain, « La jungle de Janiszewski », dans La Merveille. Prix Louise Weiss de littérature, préface de Jean-Michel Maulpoix, Strasbourg, Presses universitaires de Strasbourg, 2022, p. 65-72. ISBN 979-10-344-0136-9.",
+    "doi": null,
+    "url": "jungle-de-janiszewski.html",
+    "italics": [
+      "La Merveille. Prix Louise Weiss de littérature"
+    ]
   }
 ]

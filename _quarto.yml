@@ -5,6 +5,7 @@ project:
     - index.qmd
     - carnet.qmd
     - these.qmd
+    - jungle-de-janiszewski.qmd
     - 404.qmd
     - 'carnet/**/*.qmd'
   pre-render: python3 scripts/build_catalogue.py
