@@ -1,5 +1,6 @@
 ---
 title: "Archives"
+pagetitle: "Archives"
 description: "Dossier archivistique Gabrielle Peiffer constitué par Romain Peter."
 toc: false
 format:
@@ -12,3 +13,7 @@ format:
 Dossier archivistique inédit constitué et conservé par Romain Peter : lettres inédites, poèmes inédits, numéros de revues épuisés, et dernières lettres écrites par Gabrielle Peiffer à sa meilleure amie, la poétesse Sylvie Reff, avant sa mort.
 
 Fonds constitué. Statut : en cours de patrimonialisation. Institution de conservation : à déterminer.
+
+## Découverte des lettres de Husserl à la BNU
+
+Le fonds Gabrielle Peiffer conservé à la BNU est distinct du dossier privé présenté ci-dessus. Il contient les photocopies de deux lettres inédites qu’Edmund Husserl lui a adressées ; les originaux semblent perdus. J’ai repéré ces documents dans ce fonds et relaté leur découverte dans un billet publié le 17 mars 2022 sur *Lieu de recherche*, le carnet de recherche de la BNU, sous le compte éditorial de Christophe Didier. [DOI : 10.58079/m49n](https://doi.org/10.58079/m49n).
