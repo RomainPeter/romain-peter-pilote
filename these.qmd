@@ -1,5 +1,6 @@
 ---
 title: "Les médiations de la rationalité"
+pagetitle: "Les médiations de la rationalité — Thèse"
 subtitle: "Objectivation, historicité et clôture dans la philosophie des mathématiques française"
 description: "Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française."
 toc: false

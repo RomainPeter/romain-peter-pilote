@@ -1,5 +1,6 @@
 ---
 title: "Romain Peter — Academic Profile"
+pagetitle: "Academic Profile"
 description: "Academic profile of Romain Peter, in philosophy of mathematics and history of science."
 lang: en
 toc: false
@@ -16,7 +17,7 @@ I work in philosophy of mathematics and the history of science, with a focus on 
 
 **Mediations of Rationality: Objectivation, Historicity, and Closure in French Philosophy of Mathematics** (*Les médiations de la rationalité. Objectivation, historicité et clôture dans la philosophie des mathématiques française*). PhD dissertation, University of Strasbourg, defended on 26 November 2026; supervisor: Édouard Mehl. Jury: Hourya Bénis-Sinaceur, David Rabouin, Dominique Pradelle, Jean-Philippe Narboux.
 
-The dissertation asks how mathematical objectivity can be reconciled with the historical institution of mathematical contents.<br>Writing, figuration, archiving, and structuring are treated as constitutive mediations through which mathematical truths become available.<br>A “regime of rationality” names a configuration of mediations that makes certain operations visible, legible, comparable, and subject to norms.<br>The study examines the spatial regime, which makes results co-present and inspectable by stabilizing operational trajectories in figures and structures, while transforming their legibility.<br>Through Cavaillès, Lautman, and Vuillemin, it develops a conception of universality as a revisable construction of comparability among heterogeneous practices.
+The dissertation asks how mathematical objectivity can be reconciled with the historical institution of mathematical contents. Writing, figuration, archiving, and structuring are treated as constitutive mediations through which mathematical truths become available. A “regime of rationality” names a configuration of mediations that makes certain operations visible, legible, comparable, and subject to norms. The study examines the spatial regime, which makes results co-present and inspectable by stabilizing operational trajectories in figures and structures, while transforming their legibility. Through Cavaillès, Lautman, and Vuillemin, it develops a conception of universality as a revisable construction of comparability among heterogeneous practices.
 
 **Editorial status**: manuscript in preparation for publication.
 

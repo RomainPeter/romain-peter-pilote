@@ -5,7 +5,9 @@ open-graph:
   title: "Romain Peter — Philosophie des mathématiques"
 twitter-card:
   title: "Romain Peter — Philosophie des mathématiques"
-description: "Publications, prépublications et communications — Romain Peter."
+description: "Publications, communications et autres écrits — Romain Peter."
+aliases:
+  - /romain-peter-pilote/
 body-classes: no-title-block
 toc: false
 format:
@@ -24,10 +26,6 @@ Thèse soutenue le 26 novembre 2026 à l’Université de Strasbourg, sous la di
 ## Publications
 
 {{< include _catalogue.qmd >}}
-
-## Prépublications (Preprints)
-
-{{< include _preprints.qmd >}}
 
 ## Communications et autres écrits
 
